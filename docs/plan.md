@@ -87,7 +87,7 @@ The source-to-activity mapping uses the saved employer notes reviewed November 4
 
 [Return to the full research Overview →](./overview)
 
-## Build review — December 1, 2026
+## Build review — December 1, 2026 {#build-review-december-1-2026}
 
 **1. Portfolio + career research.** [Open the hosted portfolio foundation](./portfolio.html). It is a new portfolio page within this existing site; the research homepage and source records remain available. The earlier plan above is historical context, not a claim that its proposed pages were already built.
 

@@ -32,3 +32,11 @@ These are build and AI-assisted browser checks, not peer research or participant
 - Published only the anonymized excerpt with no participant names/demographics. Product implication and proposed validation are explicitly new/planned interpretation.
 - Production build passed; 358 internal file/asset references resolved.
 - Updated the review record to distinguish completed trace from planned usability work.
+
+## Portfolio Build — December 1, 2026
+
+- Added /portfolio.html within the existing career research site; existing research records preserved.
+- Production build passed; 406 internal file/asset references resolved.
+- Actual AI-assisted desktop browser inspection: introduction, undergraduate UX research internship target, page navigation, employer-to-design explanation and three in-progress project sections present.
+- Coordinated Build chat actual browser checks: mobile viewport 390 × 844, content width 375px; no horizontal overflow. Keyboard activation of Read research evidence navigated to the Spotify evidence record.
+- These checks are interface verification, not new participant research or peer feedback. Proposed product improvements remain unvalidated.

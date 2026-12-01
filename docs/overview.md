@@ -4,6 +4,8 @@ outline: [2, 3]
 
 # Career research overview
 
+[Hosted portfolio foundation](./portfolio.html) · [Build review — December 1](./plan.html#build-review-december-1-2026)
+
 [1. Individual portfolio + career research — plan and review record →](./plan)
 
 This page brings together the selected employers, role comparison, relevant activities, skill gaps, and learning priorities. Follow the links for the full records and supporting work.

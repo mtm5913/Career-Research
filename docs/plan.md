@@ -86,3 +86,32 @@ The source-to-activity mapping uses the saved employer notes reviewed November 4
 - Update planned learning actions when actual outcomes are available.
 
 [Return to the full research Overview →](./overview)
+
+## Build review — December 1, 2026
+
+**1. Portfolio + career research.** [Open the hosted portfolio foundation](./portfolio.html). It is a new portfolio page within this existing site; the research homepage and source records remain available. The earlier plan above is historical context, not a claim that its proposed pages were already built.
+
+### Introduction, reader, navigation and projects
+
+The portfolio introduces Megan as an HCI bachelor's student expecting May 2028 graduation, with a target direction of undergraduate UX research internships and an interest in AI-enabled products/research workflows. Page navigation links Selected work, Approach, About and this Build record. The Spotify research trace is featured first, followed by Fieldlight and the social-media diary-study contribution.
+
+Each case study has a visible **in progress** label. Spotify has existing interview evidence but no implemented/retested proposal; Fieldlight has a working hosted technical foundation but no completed UX usability study; diary-study design opportunities are not implemented or validated. The diary coursework is not the IS373 group review. No group deliverable is submitted in this record.
+
+### How an employer posting shaped the design
+
+The [Deltek UX Research Intern source record](./jobs/sources.html#deltek) emphasizes study documentation, synthesis and communicating findings. The portfolio therefore places the Spotify excerpt → annotation → bounded finding → proposed decision trace before the technical demo. Each project shows Megan’s role, evidence and limits. Deltek's [two-method requirement](./jobs/sources.html#deltek-exact-two-method-requirement) is an explicit gap: two interviews do not establish two collection methods. Employer wording was checked November 17; current hiring availability is not claimed.
+
+### Code, sources and existing checks
+
+- [Portfolio source](https://github.com/mtm5913/Career-Research/blob/main/docs/portfolio.md) · [Portfolio component](https://github.com/mtm5913/Career-Research/blob/main/docs/.vitepress/theme/PortfolioBuild.vue)
+- [Employer evidence](./jobs/sources.html) · [Spotify evidence trace](./work/spotify.html#interview-excerpt-to-product-implication)
+- [Existing readability feedback and checks — issue 1](https://github.com/mtm5913/Career-Research/issues/1) · [Published build/deployment checks](https://github.com/mtm5913/Career-Research/actions)
+- [RAG technical record](https://mtm5913.github.io/RAG-Research/overview.html) · [Hosted Fieldlight app](https://fieldlight.megan373lab.xyz)
+
+### Changed / checked / next
+
+**Changed:** Added the first portfolio foundation using existing, attributed evidence; preserved the research pages; made the employer-to-design decision and unfinished case studies explicit. AI prepared the page and check record from Megan’s supplied background, research choices and coursework records.
+
+**Checked December 1 (AI-assisted):** The production build passed and 406 internal links/assets passed. Desktop browser inspection showed the introduction, target role, navigation, project sections and in-progress labels. In the coordinated Build chat, a 390 × 844 mobile viewport had 375px content width (no horizontal overflow), and keyboard activation of Read research evidence opened the Spotify record. These are actual interface checks, not a participant study or new peer feedback. [Execution record](https://github.com/mtm5913/Career-Research/blob/main/CHECKS.md). Earlier research-source checks and peer feedback retain their original dates and scope.
+
+**Next:** Gather observations, implement a justified change and retest before describing proposed UX improvements as validated. Continue developing the in-progress case studies. No new interview, participant session or independent coding claim follows from this portfolio build.

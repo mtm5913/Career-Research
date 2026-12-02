@@ -28,3 +28,7 @@ Build, link and publication results are appended after execution. New case-study
 ## Local production verification
 
 VitePress build passed and 453 internal file/asset references resolved. `git diff --check` passed. Generated HTML contains the explicit `checked-release-december-2-2026` checkpoint ID. The external group Stories and evaluation link was checked against the inspected repository heading. Link tests resolve internal files, not every external URL or fragment.
+
+## New-route local browser verification
+
+Production preview on localhost:4177: keyboard Enter on Contact reached #contact and exposed exactly the supplied LinkedIn URL. Enter on individual and group case-study links opened the correct new headings. Each new case page fit 375px document width at 390px viewport and was visually inspected. The group Documented contributions link opened the pinned GitHub README and exposed the actual owner/contribution table without sign-in. These are local new-route checks; hosted new-route and CI outcomes are not inferred from them.

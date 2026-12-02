@@ -7,7 +7,7 @@ const local = (path) => withBase(path)
 <main class="portfolio-build">
   <nav class="portfolio-nav" aria-label="Portfolio navigation">
     <a class="name" href="#intro">Megan McNeal<span>UX research · HCI student</span></a>
-    <div><a href="#selected-work">Selected work</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a><a :href="local('/plan.html#build-review-december-1-2026')">Build record</a></div>
+    <div><a href="#selected-work">Selected work</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a><a :href="local('/plan.html#checked-release-december-2-2026')">Check record</a></div>
   </nav>
 
   <section id="intro" class="portfolio-hero">
@@ -41,7 +41,7 @@ const local = (path) => withBase(path)
 
   <section id="about" class="about-block"><div><p class="kicker">ABOUT ME</p><h2>Research curiosity.<br>Technical context.</h2></div><div><p>I’m pursuing a bachelor’s degree in Human–Computer Interaction and expect to graduate in May 2028. UX research is my strongest interest; I also want to develop interaction design skills and understand the limits of AI systems.</p><p>I’m available full time during summer. My work here is student experience, with group contributions and AI assistance disclosed.</p><div class="card-links"><a :href="local('/about.html')">More about my background</a><a href="https://github.com/mtm5913" target="_blank" rel="noopener noreferrer">GitHub profile</a></div></div></section>
   <section id="contact" class="about-block"><div><p class="kicker">CONTACT</p><h2>Connect on LinkedIn.</h2></div><div><p>For professional conversations about UX research, interaction design and my student work, use my LinkedIn profile.</p><a class="case-link" href="https://www.linkedin.com/in/meganmcneal/" target="_blank" rel="noopener noreferrer">Megan McNeal on LinkedIn</a><p class="small-note">LinkedIn may require sign-in to view the profile or send a message.</p></div></section>
-  <footer class="portfolio-footer"><p>Megan McNeal · Portfolio · Checked December 2, 2026</p><a :href="local('/plan.html#build-review-december-1-2026')">Research, design decisions and actual checks</a></footer>
+  <footer class="portfolio-footer"><p>Megan McNeal · Portfolio · Checked December 2, 2026</p><a :href="local('/plan.html#checked-release-december-2-2026')">Research, design decisions and actual checks</a></footer>
 </main>
 </template>
 

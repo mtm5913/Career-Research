@@ -4,7 +4,7 @@
 
 A photography question-answering learning project with a small, attributed source collection and inspectable evidence.
 
-[Open the hosted app](https://fieldlight.megan373lab.xyz) · [Code and setup](https://github.com/mtm5913/RAG-Research) · [Technical research record](https://mtm5913.github.io/RAG-Research/overview.html) · [Executed source trace](https://mtm5913.github.io/RAG-Research/source-trace.html)
+[Open the hosted app](https://fieldlight.megan373lab.xyz) · [Code](https://github.com/mtm5913/RAG-Research) · [Setup instructions](https://github.com/mtm5913/RAG-Research/blob/main/app/deploy/README.md) · [Technical research record](https://mtm5913.github.io/RAG-Research/overview.html) · [Executed source trace](https://mtm5913.github.io/RAG-Research/source-trace.html)
 
 ## Purpose and reader
 

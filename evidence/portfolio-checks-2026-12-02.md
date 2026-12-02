@@ -32,3 +32,14 @@ VitePress build passed and 453 internal file/asset references resolved. `git dif
 ## New-route local browser verification
 
 Production preview on localhost:4177: keyboard Enter on Contact reached #contact and exposed exactly the supplied LinkedIn URL. Enter on individual and group case-study links opened the correct new headings. Each new case page fit 375px document width at 390px viewport and was visually inspected. The group Documented contributions link opened the pinned GitHub README and exposed the actual owner/contribution table without sign-in. These are local new-route checks; hosted new-route and CI outcomes are not inferred from them.
+
+## Hosted new-route verification and CI outcomes
+
+- Release 28df140 CI build/deployment: [success](https://github.com/mtm5913/Career-Research/actions/runs/46975041201).
+- Follow-up 89d06b5 CI build/deployment: [success](https://github.com/mtm5913/Career-Research/actions/runs/46976084563). Both had initially waited in the runner queue; pending was not counted as passed.
+- Hosted portfolio exposes Contact, Read the individual case study and Read the group-system case study. Keyboard Enter opened the expected Fieldlight and Lecture to Learning headings on their hosted URLs.
+- Hosted Contact section points exactly to https://www.linkedin.com/in/meganmcneal/ and explains the LinkedIn sign-in limitation. The destination's guest authentication wall was checked earlier; no message was sent.
+- The new hosted Fieldlight and group case pages preserve their in-progress labels and contribution limits. Source/evidence links were inspected locally; the pinned group contribution README opened publicly without sign-in.
+- New case-page 390px readability checks were executed on the local production preview. A later hosted viewport attempt was concurrently reset to 1280px by the shared browser activity; no separate hosted 390px result is claimed for that attempt. Earlier hosted portfolio/Spotify/diary 390px observations remain as recorded above.
+
+This documentation follow-up records already-executed outcomes for the cited versions. Its own later deployment does not turn the missing group demo or a LinkedIn message into completed checks.

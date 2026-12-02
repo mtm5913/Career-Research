@@ -1,0 +1,21 @@
+{
+  "captured": "2026-12-02",
+  "runs": [
+    {
+      "head_sha": "89d06b5b803c39713b2ba5b2b384c0251c796ff5",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/mtm5913/Career-Research/actions/runs/46976084563",
+      "created_at": "2026-12-02T21:36:08Z",
+      "updated_at": "2026-12-02T21:37:59Z"
+    },
+    {
+      "head_sha": "28df140f212930af3a54f658ff4e6b700c8ce925",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/mtm5913/Career-Research/actions/runs/46975041201",
+      "created_at": "2026-12-02T21:30:21Z",
+      "updated_at": "2026-12-02T21:37:02Z"
+    }
+  ]
+}

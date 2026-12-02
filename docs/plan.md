@@ -141,7 +141,7 @@ The IS375 diary study remains a separate coursework example. Team delivery still
 
 **Changed:** Added individual Fieldlight and IS373 group-system case studies, pinned contribution links, Contact navigation and the supplied LinkedIn route, plus this dated checkpoint to the existing record.
 
-**Checked:** The hosted keyboard, phone-width and project-interface observations above were executed December 2 by AI at Megan's request. They are not peer tests. The new case-study link will be checked after publication; its release outcome belongs in the check record.
+**Checked:** The hosted keyboard, phone-width and project-interface observations above were executed December 2 by AI at Megan's request. They are not peer tests. After publication, keyboard activation opened both new case-study headings on the hosted site and the Contact link exposed the supplied LinkedIn destination. New case pages were also read at 390px in the local production preview. [Release 28df140 CI](https://github.com/mtm5913/Career-Research/actions/runs/46975041201) and [follow-up 89d06b5 CI](https://github.com/mtm5913/Career-Research/actions/runs/46976084563) both completed successfully. See the check record for the exact local/hosted distinction and LinkedIn/group-demo limits.
 
 **Next:** Continue the unfinished group implementation and record actual contribution/results when available. A LinkedIn message was not sent. Continue with the technical record for application persistence, repeat import and permission checks.
 

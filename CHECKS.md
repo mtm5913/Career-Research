@@ -44,3 +44,5 @@ These are build and AI-assisted browser checks, not peer research or participant
 ## Portfolio checked release — December 2, 2026
 
 See [dated audit](evidence/portfolio-checks-2026-12-02.md) for hosted keyboard/phone observations, initially missing links, supplied group contribution evidence, LinkedIn guest limitation, and new case-study routes. Local production build passed; 453 internal links/assets resolved. CI and hosted new-route outcomes must remain distinct from these local results.
+
+Hosted new individual/group routes and Contact verified after publication. CI success for 28df140 and 89d06b5 is recorded with exact workflow URLs in the dated audit, including the earlier runner queue and remaining external limitations. New case-page phone emulation was local; no physical-device or new peer test is claimed.

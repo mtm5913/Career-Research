@@ -40,3 +40,7 @@ These are build and AI-assisted browser checks, not peer research or participant
 - Actual AI-assisted desktop browser inspection: introduction, undergraduate UX research internship target, page navigation, employer-to-design explanation and three in-progress project sections present.
 - Coordinated Build chat actual browser checks: mobile viewport 390 × 844, content width 375px; no horizontal overflow. Keyboard activation of Read research evidence navigated to the Spotify evidence record.
 - These checks are interface verification, not new participant research or peer feedback. Proposed product improvements remain unvalidated.
+
+## Portfolio checked release — December 2, 2026
+
+See [dated audit](evidence/portfolio-checks-2026-12-02.md) for hosted keyboard/phone observations, initially missing links, supplied group contribution evidence, LinkedIn guest limitation, and new case-study routes. Local production build passed; 453 internal links/assets resolved. CI and hosted new-route outcomes must remain distinct from these local results.

@@ -115,3 +115,34 @@ The [Deltek UX Research Intern source record](./jobs/sources.html#deltek) emphas
 **Checked December 1 (AI-assisted):** The production build passed and 406 internal links/assets passed. Desktop browser inspection showed the introduction, target role, navigation, project sections and in-progress labels. In the coordinated Build chat, a 390 × 844 mobile viewport had 375px content width (no horizontal overflow), and keyboard activation of Read research evidence opened the Spotify record. These are actual interface checks, not a participant study or new peer feedback. [Execution record](https://github.com/mtm5913/Career-Research/blob/main/CHECKS.md). Earlier research-source checks and peer feedback retain their original dates and scope.
 
 **Next:** Gather observations, implement a justified change and retest before describing proposed UX improvements as validated. Continue developing the in-progress case studies. No new interview, participant session or independent coding claim follows from this portfolio build.
+
+## Checked release — December 2, 2026 {#checked-release-december-2-2026}
+
+**1. Portfolio + career research**
+
+[Hosted portfolio](./portfolio) · [Individual Fieldlight case study](./work/fieldlight) · [IS373 group-system case study](./work/lecture-to-learning) · [Group-coursework case study](./work/diary) · [Spotify research evidence](./work/spotify) · [Code](https://github.com/mtm5913/Career-Research) · [Check record](https://github.com/mtm5913/Career-Research/blob/main/evidence/portfolio-checks-2026-12-02.md)
+
+### Actual hosted checks
+
+- Keyboard: Tab from **Selected work** moved focus to **Approach**. Enter on **Read the research evidence** opened the Spotify excerpt-to-product-implication route. Enter on the linked diary-study case opened its contribution record.
+- Phone-width browser: at 390 × 844, the portfolio, Spotify and diary-study pages each had 375px document width within a 390px viewport. Visual inspection showed readable, wrapping content with no document-level horizontal scrolling. This was desktop browser emulation, not a physical-phone test.
+- Project access: the featured Fieldlight HTTPS page opened without sign-in and displayed the live-mode interface and seven-passage source collection. The RAG chat owns the new answer, restart, import and permission checks; loading the interface alone is not an answer-quality check.
+- Added a dedicated individual Fieldlight case-study route with app, code/setup, import, source trace, issue and dated check links.
+
+### Contact and group evidence supplied
+
+Megan supplied [her LinkedIn profile](https://www.linkedin.com/in/meganmcneal/) as the professional contact route. The portfolio now exposes it under **Contact**. The guest-browser route reached LinkedIn's sign-in wall; identity comes from Megan's supplied URL. No message was sent, and message delivery/profile access without sign-in is not claimed.
+
+Megan supplied [Lecture to Learning](https://github.com/mtm5913/lecture-to-learning) as the IS373 group project and directed us to its contribution record. The case study links the repository and pinned contribution/design evidence at commit `d65d5f9`. It distinguishes my documented planning work, Daniel's contributions and planned assignments. The inspected README lists no demo and labels implementation checks not run; this remains an unfinished group application, not a missing link silently marked passed.
+
+The IS375 diary study remains a separate coursework example. Team delivery still belongs in the group review. The individual case study documents my contribution rather than submitting team work in a third individual section.
+
+### Changed / checked / next
+
+**Changed:** Added individual Fieldlight and IS373 group-system case studies, pinned contribution links, Contact navigation and the supplied LinkedIn route, plus this dated checkpoint to the existing record.
+
+**Checked:** The hosted keyboard, phone-width and project-interface observations above were executed December 2 by AI at Megan's request. They are not peer tests. The new case-study link will be checked after publication; its release outcome belongs in the check record.
+
+**Next:** Continue the unfinished group implementation and record actual contribution/results when available. A LinkedIn message was not sent. Continue with the technical record for application persistence, repeat import and permission checks.
+
+[2. RAG app + technical research — checked release](https://mtm5913.github.io/RAG-Research/overview.html#checked-release-2026-12-02)

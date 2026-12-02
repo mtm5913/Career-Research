@@ -23,3 +23,7 @@ This site records an independent comparison of three AI-related career direction
 The [source ledger](./jobs/sources) records the employer review date and unresolved details. The [Overview](./overview) is the starting point for the complete documentation.
 
 [GitHub / mtm5913](https://github.com/mtm5913) · [Supporting activities](./work)
+
+## Professional contact
+
+[Connect with Megan McNeal on LinkedIn](https://www.linkedin.com/in/meganmcneal/). The profile URL was supplied by Megan; LinkedIn may require sign-in. No message was sent as part of the check.

@@ -18,6 +18,14 @@ I contributed research questions, conducted two interviews, and annotated respon
 
 [Read the Spotify case study →](./work/spotify)
 
+## Fieldlight: photography guidance with inspectable sources
+
+**Individual RAG application · Hosted prototype · Case study in progress**
+
+I chose the purpose, audience, scope and retrieval direction, supplied learning notes, and reviewed results. The case study links the working app, code, sources and dated technical checks, with AI help disclosed.
+
+[Read the Fieldlight case study](./work/fieldlight)
+
 ## Olive: a source-grounded conversation
 
 **Provectus reference · FastAPI · RAG · AI-assisted development**
@@ -26,3 +34,11 @@ I directed and reviewed experience changes in Olive, including a more conversati
 
 [Read the Olive case study →](./work/olive)
 
+
+## Lecture to Learning: shared content system
+
+**IS373 group system · Planning contribution · Case study in progress**
+
+The group repository documents my lecture workflow, prior RAG research and teacher-approval design contribution, with Daniel's library/version ideas attributed. The current record is planning evidence; it lists no working demo.
+
+[Read the group-system case study](./work/lecture-to-learning) · [Group repository](https://github.com/mtm5913/lecture-to-learning)

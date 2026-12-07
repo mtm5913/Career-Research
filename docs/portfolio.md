@@ -137,7 +137,7 @@ A teacher-controlled path from a permitted transcript to reviewed learning mater
 
 [Open teacher desk ↗](https://lecture.megan373lab.xyz/) · [Code and current team record ↗](https://github.com/mtm5913/lecture-to-learning)
 
-**Current evidence:** A single-lecture workspace, concise prepared psychology example, editable materials and source comparison. My feedback shaped the redesign; my retry and the outside-group review remain pending.
+**Current evidence:** A single-lecture workspace, concise prepared psychology example, editable materials and source comparison. My feedback shaped the redesign; my retry confirmed the improved questions and found a correction bug. That bug is fixed and AI-retested; my retry of the patch and the outside-group review remain pending.
 
 <details class="case-detail">
 <summary>Read the group article, source trace, contributions and checks</summary>
@@ -172,11 +172,13 @@ My [December 6 personal walkthrough](https://github.com/mtm5913/lecture-to-learn
 
 In my [December 7 feedback](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/megan-workspace-feedback-2026-12-07.md), I found the all-lectures page confusing, the prominent sample-loading action unlike a teacher’s workflow, and repeated generic questions/full transcript extracts unhelpful. I requested one selected lecture, actual concept questions, concise learning points and access to the original wording as evidence.
 
-The redesign added the scoped lecture chooser, file/paste import, optional example, separate formats, editable materials and concise prepared psychology pack. My personal retry of this redesign **has not yet been reported**; the following are AI checks, not a passed human retry.
+The redesign added the scoped lecture chooser, file/paste import, optional example, separate formats, editable materials and concise prepared psychology pack. In my [follow-up walkthrough](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/megan-correction-feedback-2026-12-07.md), the first encoding question and changes looked good. I then edited its definition and found the question disappeared. I clarified the intended correction scenario: a transcript might wrongly say “into a bowl”; correcting it to “into memory” should retain the question and update its answer. Audio transcription itself remains unimplemented.
 
 [Current release/check record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/LECTURE-WORKSPACE.md) links **20 Python tests, 13 reader state checks and 53 local plus 53 hosted HTTP assertions**, covering multiple-lecture isolation, changed-source guards, citation/edit permissions and renewed approval. [Hosted results](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/workspace-hosted-2026-12-07.json) · [Browser record](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/workspace-browser-2026-12-07.md) includes file selection, editing, publication, student practice and a detected/fixed format-selection issue. Exact setup and code are pinned in the [release tag](https://github.com/mtm5913/lecture-to-learning/tree/lecture-workspace-2026-12-07).
 
 Earlier component review found [stale evidence after failed reload](https://github.com/dan38-cmyk/Group-Content-System/issues/1), [omitted question prompts](https://github.com/dan38-cmyk/Group-Content-System/issues/2) and [invalid IDs falling back to a snapshot](https://github.com/dan38-cmyk/Group-Content-System/issues/3). Daniel’s [component fixes](https://github.com/dan38-cmyk/Group-Content-System/commit/5dd7fc537eee4ca2a5de00246f3f6f15ef84be9d) were integrated and regression-checked. These AI-assisted checks are distinct from the pending outside-group review.
+
+The [definition-correction patch](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/DEFINITION-CORRECTION.md), release `definition-corrections-2026-12-07` at `abaf60b`, recognizes current action definitions and coordinated clauses, retains source order, and never reuses an answer whose source hash changed. AI checks confirm the corrected “What is encoding?” answer uses the new passage/version and old publication stays withdrawn until renewed review. **25 Python tests, 13 reader checks, 59 local and 59 hosted assertions passed.** The deliberately incorrect negative-control draft stayed private. These are AI retests; my personal retry of this specific patch is not yet reported. The positive redesign observations above remain completed evidence.
 
 ### Architecture choice and limits
 
@@ -186,7 +188,7 @@ The current release uses source/version/review records, local preparation rules 
 
 ### Review status
 
-The **portfolio** walkthrough and retry are complete with AI assistance: [Career issue #6 and recheck](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179) confirmed role/evidence discovery and the corrected group-demo link; Megan clarified that Daniel participated alongside AI. That review does not count as the later redesigned **group app** retry. Megan’s new retry, the outside-group feedback and the class presentation remain pending in the shared record.
+The **portfolio** walkthrough and retry are complete with AI assistance: [Career issue #6 and recheck](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179) confirmed role/evidence discovery and the corrected group-demo link; Megan clarified that Daniel participated alongside AI. That review is separate from my actual redesigned **group app** walkthrough and correction-bug report above. Only the new correction-patch retry, outside-group feedback and class presentation remain pending in the shared record.
 
 </details>
 

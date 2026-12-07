@@ -1,6 +1,6 @@
 ---
 title: Career Research
-outline: false
+outline: [2, 2]
 ---
 <PageSections />
 

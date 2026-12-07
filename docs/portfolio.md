@@ -1,6 +1,6 @@
 ---
 title: Megan McNeal — Portfolio
-outline: false
+outline: [2, 2]
 ---
 <PageSections />
 

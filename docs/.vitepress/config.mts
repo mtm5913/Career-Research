@@ -7,7 +7,7 @@ export default defineConfig({
   siteTitle: 'Megan McNeal',
   logoLink: `${process.env.SITE_BASE || '/Career-Research/'}portfolio.html`,
   nav: [{text:'Portfolio',link:'/portfolio'},{text:'Career Research',link:'/overview'}],
-  outline:false, sidebar:false,
+  outline:[2,2], sidebar:false,
   footer:{message:'Portfolio + Career Research',copyright:'Megan McNeal · HCI · Expected May 2028'}
  }
 })

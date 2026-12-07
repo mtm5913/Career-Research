@@ -1,5 +1,7 @@
 import DefaultTheme from 'vitepress/theme'
 import ResearchHome from './ResearchHome.vue'
 import JobExplorer from './JobExplorer.vue'
+import LegacyRedirect from './LegacyRedirect.vue'
+import PageSections from './PageSections.vue'
 import './style.css'
-export default { extends: DefaultTheme, enhanceApp({app}) { app.component('ResearchHome',ResearchHome); app.component('JobExplorer',JobExplorer) } }
+export default { extends: DefaultTheme, enhanceApp({app}) { app.component('LegacyRedirect',LegacyRedirect); app.component('PageSections',PageSections); app.component('ResearchHome',ResearchHome); app.component('JobExplorer',JobExplorer) } }

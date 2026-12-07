@@ -1,120 +1,182 @@
 ---
-outline: [2, 3]
+title: Career Research
+outline: false
 ---
+<PageSections />
 
-# Career research overview
+<div class="simple-intro">
+<p class="page-label">MEGAN MCNEAL · CAREER RESEARCH</p>
 
-[Hosted portfolio foundation](./portfolio.html) · [Build review — December 1](./plan.html#build-review-december-1-2026)
+# Career research
 
-[1. Individual portfolio + career research — plan and review record →](./plan)
+**1. Individual portfolio + career research**
 
-This page brings together the selected employers, role comparison, relevant activities, skill gaps, and learning priorities. Follow the links for the full records and supporting work.
+I compared three original employer postings to decide what direction fits my interests and what evidence my portfolio should show. I’m studying HCI at bachelor’s level, expect to graduate in **May 2028**, and am available full time during summer.
 
-## 1. Research purpose
+[Direction](#direction) · [Employer records](#employer-postings) · [Design decisions](#portfolio-decisions) · [Reviews and checks](#review-record) · [Portfolio →](./portfolio.html)
 
-I am an HCI bachelor's student expecting to graduate in **May 2028**, with full-time summer availability. My strongest interest is UX research, with an additional interest in design and how AI is used in practice.
+</div>
 
-The purpose is to compare how UX research, forward deployed engineering, and AI product engineering use AI, then identify a provisional career direction and practical development priorities.
+## My provisional direction {#direction}
 
-The research compares three original employer postings. It includes FDE as a reference, an internship, and an experienced product-engineering role. These are three examples to learn from, rather than a complete picture of the job market.
+**UX research involving AI-enabled products or AI-assisted research workflows.** Understanding behavior, interviewing and synthesis interest me most. Technical learning helps me understand AI limits and work with engineers; the engineering postings are development references, not claims that I qualify now.
 
-[About me and this research →](./about)
+## Three directions compared {#compare-directions}
 
-## 2. The three selected employer records
-
-Source descriptions were reviewed **November 4, 2026**. Availability and eligibility are not assumed from an accessible page.
-
-| Employer and exact title | Career direction and stage | Listed location | How AI appears in the work |
-|---|---|---|---|
-| Deltek — UX Research Intern | UX research using AI; internship | Herndon, Virginia / Tampa, Florida | AI-supported research synthesis, discovery, and repository work |
-| Provectus — Associate Forward Deployed Engineer | FDE; associate | New York / New Jersey; NYC office three days weekly | Build and evaluate LLM applications, retrieval, and customer solutions |
-| Anthropic — Product Engineer, Computer Use | AI product engineering; experienced reference | San Francisco / New York City / Seattle; at least 25% office attendance | Develop Claude computer-use products, interfaces, and agent behavior |
-
-Deltek's work arrangement and summer year need confirmation. Provectus requires a degree that I have not yet completed; acceptance of HCI is not explicit. Anthropic is a longer-term reference requiring production ownership, rather than a claim that I qualify now.
-
-[Browse the employer postings →](./jobs/) · [Read requirements, preferences, responsibilities, excerpts, and eligibility →](./jobs/sources)
-
-## 3. What the comparison shows
-
-### UX research using AI
-
-The center of the work is planning studies, interpreting evidence, and communicating findings. AI supports the research process. This direction aligns most closely with my interest in understanding people's behavior.
-
-[Explore UX research and the Deltek reference →](./roles/ux-research)
-
-### Forward deployed engineering
-
-The center of the work is understanding a customer's workflow and delivering a working technical solution. The Provectus reference adds programming, integration, evaluation, and deployment expectations.
-
-[Explore FDE and the Provectus reference →](./roles/fde)
-
-### AI product engineering
-
-The center of the work is turning user needs into working products across interfaces and services. The Anthropic reference connects design judgment to implementation, agent reliability, and iteration with external users.
-
-[Explore AI product engineering and the Anthropic reference →](./roles/product-engineering)
-
-**Provisional choice:** UX research involving AI-enabled products or AI-assisted research workflows. Technical learning can help me understand system limits and collaborate with engineers. Deltek is a UX research alternative; using AI in research does not make it retrieval engineering or model evaluation.
-
-[Compare all three directions side by side →](./roles/)
-
-## 4. Relevant activities and current gaps
-
-These activities support particular responsibilities; they do not establish every qualification in the postings.
-
-| Employer responsibility | Existing activity and my contribution | Gap to develop |
+| Role family / employer | Work and AI use | My current evidence and main gap |
 |---|---|---|
-| Deltek: conduct studies and synthesize findings | [Spotify coursework ↗](./work/spotify)<br>I conducted two semi-structured interviews and annotated responses for themes | Practice a second research method; strengthen recruitment, consent, and study documentation |
-| Provectus: understand workflows and check an AI solution | [Olive ↗](./work/olive)<br>I chose intended behavior, requested interface revisions, and reviewed flows and selected checks with coaching. AI implemented and tested the code | Independently explain programming, retrieval, and deployment behavior |
-| Anthropic: translate user problems into features | [Social-media diary study ↗](./work/diary)<br>The findings were group work; I created all eight design opportunities | Implement a proposal and test whether it addresses the observed problem |
+| UX research using AI — **Deltek** | Conduct studies, synthesize findings and maintain research knowledge; AI supports synthesis and discovery | [Spotify interviews ↗](./portfolio.html#spotify). Need a completed second research method. |
+| Forward deployed engineering — **Provectus** | Discover customer workflows; build, evaluate and deploy LLM/retrieval solutions | [Olive decisions and review ↗](./portfolio.html#olive). Need independent programming, retrieval and delivery skills. |
+| AI product engineering — **Anthropic** | Turn user needs into full-stack product features and improve computer-use agent reliability | [Diary-study opportunities ↗](./portfolio.html#diary). Need implementation and validation with users. |
 
-## 5. Planned next actions
+**UX research versus AI product engineering:** Both connect user needs to changes. Research emphasizes study design and reliable interpretation; product engineering adds implementation and production ownership. UX research best matches my current interests and evidence. FDE is the required engineering reference and adds a customer-delivery comparison.
 
-These are the original **2026** target dates. Outcomes for these actions have not been recorded; elapsed dates do not indicate completion.
+Deltek is a UX research alternative using AI; it is not reclassified as retrieval engineering or model evaluation. All three examples use AI, but not every title contains “AI.”
 
-| Date | Planned action | Record to keep |
+## Original employer records {#employer-postings}
+
+**Access/review date: November 4, 2026**, with Deltek’s exact two-method wording rechecked November 17. These are saved research notes, not confirmation the roles are still hiring. Required and preferred qualifications are separated below.
+
+| Employer / exact title | Listed location | Career stage and eligibility limit |
 |---|---|---|
-| Nov 8 | Define five Olive user tasks and their expected behavior | Task list, expected outcomes, and source boundaries |
-| Nov 10 | Draft an Olive usability protocol; map a coursework design proposal to its original research observation | Protocol and evidence-to-decision mapping |
-| Nov 12 | Trace a retrieval request and reproduce a missing-evidence check | Explanation, observed output, and limitations |
-| Nov 17 | Prepare the Plan review | Employer records, comparison, activity mapping, and learning priorities |
+| **Deltek — UX Research Intern** | Herndon, VA / Tampa, FL | Internship; relevant degree enrollment. Summer year, work arrangement and sponsorship need confirmation. |
+| **Provectus — Associate Forward Deployed Engineer** | NY/NJ; NYC office three days weekly | Degree required; mine is unfinished and HCI acceptance is not explicit. |
+| **Anthropic — Product Engineer, Computer Use** | San Francisco / NYC / Seattle; at least 25% office attendance | Experienced production reference, not a current qualification claim. |
 
-[Full learning plan →](./roadmap)
-
-## 6. Navigate the research
-
-| Page | What it contains |
-|---|---|
-| [Plan and review record →](./plan) | Target reader, proposed portfolio outline, two layout alternatives, selection, and changed / checked / next |
-| [Compare roles →](./roles/) | Responsibilities, outputs, entry expectations, overlap, and provisional direction |
-| [Employer postings →](./jobs/) | Three selected roles, with a career-level filter and original posting links |
-| [Source ledger →](./jobs/sources) | Review date, eligibility, required and preferred qualifications, three responsibilities, excerpts, gaps, and next actions |
-| [Supporting activities →](./work) | Spotify interviews, Olive development/review, and diary-study design opportunities |
-| [Learning plan →](./roadmap) | Development priorities and dated planned actions |
-| [About →](./about) | HCI background and the purpose of this research documentation |
-
-## 7. Sources, limits, and completion status
-
-- Employer notes separate required and preferred qualifications, responsibilities, eligibility, and unresolved details. Recheck the original postings before applying.
-- The full personal reflection and raw participant records are excluded from the public site.
-- Supporting work discloses AI assistance, group contributions, and untested proposals.
-- Posting details are recorded as of the stated review date. Later hiring status and completion of planned learning actions have not been established.
-
-[Source ledger and research method →](./jobs/sources) · [Learning priorities →](./roadmap#my-priority-gap)
+<details class="case-detail" id="deltek">
+<summary>Deltek — source, qualifications, responsibilities and action</summary>
 
 
-## Peer feedback: homepage readability — November 16, 2026
+**Exact title:** UX Research Intern · **ID:** 11222BR · **Industry:** Enterprise software.
 
-[GitHub issue #1](https://github.com/mtm5913/Career-Research/issues/1) records feedback received from a peer and posted by the project owner because the peer could not post directly. The peer reported crowded homepage headline letters/words and process text too small to read: “read → compare → question → choose a next step”. The peer was not identified by name in the supplied feedback.
+[Original employer source](https://careers.deltek.com/job/23930597/ux-research-intern-onsite/)
 
-**Decision and changed documentation:** Accept the feedback. Remove negative tracking from the homepage headline and its italic text, add a little word spacing, and use 1.25 line spacing. Increase the process text from 8px desktop / 6px mobile to 14px at both sizes with 1.7 line spacing. Let the card grow and its content flow vertically so wrapped text does not overlap the note. Preserve the wording and site colors. This section records the feedback, decision, change, checks and next step in the existing research record.
+- **Status/date:** Description and recruitment route accessible; hiring unconfirmed. Posted September 29, 2026; deadline not stated.
+- **Location/travel:** Herndon, VA / Tampa, FL. Work arrangement needs confirmation. Ten-week summer program; year/travel not stated.
+- **Required:** Relevant degree enrollment, two methods through coursework/projects, analysis, communication, organization, distributed teamwork.
+- **Preferred:** B2B experience, Figma/Miro/survey tools, AI research workflows, mapping, research samples.
+- **Three tasks:** Recruit/facilitate/document studies; synthesize evidence; maintain repository.
+- **AI responsibility, What You’ll Do:** Learn AI-supported research workflows for synthesis, metadata, and discovery.
+- **Eligibility:** HCI enrollment fits one criterion; no master's restriction or graduation window. Sponsorship unstated.
+- **Activity/gap/action:** Spotify interviews and annotation; second method missing; draft a usability protocol by Nov 10.
 
-**Actual checks:** AI-assisted review of local production builds at 1440 × 1000 and 390 × 844. Both headlines use normal letter spacing; process text computes to 14px. No document-level horizontal overflow was observed (1425px content at a 1440px viewport; 375px at a 390px viewport). The process text wraps on mobile and stays inside its card, below the note. Both headlines and process cards were also visually inspected in Chrome at actual 200% page zoom; content reflowed and the reviewed text remained visible without overlap. Chrome zoom was reset afterward. Production build and internal-link checks passed before adding this review section (353 internal references); final release checks are attached to the issue.
+### Exact two-method requirement {#deltek-exact-two-method-requirement}
 
-[View the updated desktop homepage screenshot](/peer-review/homepage-desktop.png).
+> Coursework or project experience in at least two UX research methods (e.g., interviews, usability testing, surveys, contextual inquiry).
 
-**Help and limits:** AI made the CSS changes, drafted this record and performed the browser/build checks at Megan’s request. The peer supplied the original feedback; these follow-up checks are not a peer retest or a comprehensive accessibility audit. No new employer-source review or RAG answer-quality test is claimed by this visual change.
+[Deltek — Required Qualifications](https://careers.deltek.com/job/23930597/ux-research-intern-onsite/#:~:text=Coursework%20or%20project%20experience%20in%20at%20least%20two%20UX%20research%20methods) · Wording rechecked November 17, 2026. If the highlighted link is unsupported, find **Required Qualifications** on the posting.
 
-**Peer follow-up — November 16, 2026:** Megan relayed the peer’s response to the updated homepages: “Yeah that looks much better”. This confirms the peer perceived an improvement after the typography changes. The response did not specify a device, browser, zoom level, or separate test of each text element, so those details are not claimed.
+The [Spotify activity](./portfolio.html#spotify) demonstrates interviews and qualitative synthesis. Two interviews are two sessions using one collection method; annotations do not establish a second collection method. An Olive usability study remains planned and will only add completed-study evidence after actual observations, a design change, and a retest are recorded.
 
-**Decision / next:** Keep the revised typography. Peer confirmation is now recorded; no additional change was requested in this response. Deployment and issue-resolution evidence remains in the linked GitHub issue. Recheck readability if the homepage layout or wording changes.
+
+</details>
+
+<details class="case-detail" id="provectus">
+<summary>Provectus — source, qualifications, responsibilities and action</summary>
+
+
+**Exact title:** Associate Forward Deployed Engineer · **Industry:** Applied AI/cloud implementation.
+
+[Original employer source](https://jobs.lever.co/provectus/62394851-693e-47fe-a86c-f8d9acf43ec2)
+
+- **Status/date:** Description and application link visible; posted date/deadline unstated.
+- **Location/travel:** NY/NJ; NYC office three days weekly. Travel/sponsorship unstated.
+- **Required:** STEM degree, 0–2 years, AI-assisted projects, Claude Code, Python/TypeScript, communication.
+- **Preferred:** Cloud/containers/CI/CD, AI/ML, SQL/MLOps, industry knowledge, public contributions, certifications.
+- **Three tasks:** Understand workflows; build LLM/retrieval systems; evaluate/deploy.
+- **Excerpt, What You'll Need:** “Hands-on Claude Code basics”.
+- **Eligibility:** Degree unfinished; HCI acceptance not explicit.
+- **Activity/gap/action:** Olive AI-assisted development/review; independent programming and cloud delivery missing; trace a request and reproduce a check by Nov 12.
+
+
+</details>
+
+<details class="case-detail" id="anthropic">
+<summary>Anthropic — source, qualifications, responsibilities and action</summary>
+
+
+**Exact title:** Product Engineer, Computer Use · **Industry:** AI research/products.
+
+[Original employer source](https://job-boards.greenhouse.io/anthropic/jobs/5238637008)
+
+- **Status/date:** Description/application form accessible; date/deadline unstated.
+- **Location/travel:** SF/NYC/Seattle; at least 25% office attendance, possibly more. Travel unstated.
+- **Required:** End-to-end production delivery, full-stack skills, LLM API/prompt/agent experience, external-user iteration. Bachelor's or equivalent relevant education/training/experience.
+- **Preferred:** Design instincts, automation, evaluations, analytics, agent tools/guardrails.
+- **Three tasks:** Deliver product surfaces; fix agent reliability; translate user problems/data into improvements.
+- **Excerpt, Key responsibilities:** “Translate fuzzy user pain points into concrete, shippable features”.
+- **Eligibility:** Longer-term reference; internal level/years unspecified. Sponsorship case by case; HCI equivalence unconfirmed.
+- **Activity/gap/action:** My eight diary-study feature proposals; production implementation/validation missing; define five user tasks/expected outcomes by Nov 8.
+
+
+</details>
+
+## How the research shaped the portfolio {#portfolio-decisions}
+
+**Target reader:** A reviewer hiring an undergraduate UX research intern working with AI-enabled products or research tools. They should understand my direction and individual contribution, find one skill with credible evidence, open a featured project and reach my professional contact route.
+
+**Employer-to-design decision:** Deltek emphasizes documenting studies, synthesizing findings and communicating evidence. I therefore lead with the Spotify interview → annotation → bounded finding → proposed implication, before app demos. Two interviews demonstrate one collection method; I do not count annotations as a second method. Olive usability testing remains planned until actual study observations, a change and a retest are recorded.
+
+**Portfolio outline:** Introduction and target role → Spotify research evidence → individual Fieldlight case → IS373 group case with my contribution → supplementary coursework → LinkedIn/GitHub. Each case keeps its app/code, evidence, actual checks and limits together. Raw participant data and full personal reflection stay private.
+
+### Two layouts, same content
+
+| | A — Research first | B — Demo first |
+|---|---|---|
+| Order | Introduction → research evidence → cases → contact | Introduction → prominent app demo → cases → contact |
+| Case structure | Problem → method → evidence → decision → results/limits | Result/interface → process → evidence/limits |
+| Benefit / tradeoff | Shows research reasoning; needs concise writing | Fast product access; research reasoning can be overlooked |
+
+**Selected A.** It matches the UX research reviewer’s task. App and code links remain visible, while expandable details keep the two-page site readable. These were lightweight written alternatives, not two built or peer-tested sites.
+
+## Development actions {#next-actions}
+
+These retain the original dated actions. Outcomes are not assumed because the target dates have passed.
+
+| Target date (2026) | Next action from the research | Evidence to record |
+|---|---|---|
+| Nov 8 | Define five Olive tasks and expected behavior | Task list and expected outcomes |
+| Nov 10 | Draft a usability protocol and map a diary-study proposal to an observation | Protocol; observation-to-decision trace |
+| Nov 12 | Trace retrieval and reproduce a missing-evidence check | Explanation, actual output and limits |
+| Nov 17 | Bring the Plan record together | Employer comparison, target reader and layout choice |
+
+Current priority: develop a second research method and independently explain technical behavior. The completed bounded portfolio/app peer checks do not automatically establish a formal second-method study.
+
+## Review record and checks {#review-record}
+
+### Changed / checked / next
+
+**Changed:** Condensed the site into this career-research page and one portfolio page. Case studies now expand within the portfolio; old URLs route to the relevant section. Employer records, layout alternatives, contributions, issues and checks remain available here or directly linked.
+
+**Checked:** Dated evidence below distinguishes peer feedback, Megan’s own review, AI browser checks, local tests and CI. The current simplification’s verification is recorded in [the site check log ↗](https://github.com/mtm5913/Career-Research/blob/main/evidence/two-page-site-checks.md).
+
+**Next:** Keep the group-project article current after its pending review. Continue source-support evaluation and the planned second research method. Completed portfolio review and pending group-system review are different records.
+
+### Peer walkthrough, fix and retry {#improve-december-6-2026}
+
+Daniel’s [issue #6 ↗](https://github.com/mtm5913/Career-Research/issues/6) found the group card still described planning and lacked a direct demo. I updated the card and group case with the working release, contribution and scope. [His same-task retry ↗](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179) passed: target role and Spotify interviewing/qualitative evidence were easy to find, and the group demo and current status were clear. Issue #6 is closed.
+
+**Completed with AI assistance:** Megan clarified December 7 that Daniel checked alongside AI; AI operated the browser. This attribution supplements the original comment. The separate group-system review remains pending.
+
+<details class="case-detail">
+<summary>Earlier feedback, hosted checks and stage records</summary>
+
+- **November 16 readability:** A peer reported crowded headline text and small process text. Spacing and text size were revised; desktop/mobile/200% zoom checks were AI-executed. Megan relayed the peer’s retry: “Yeah that looks much better.” [Issue #1 and evidence ↗](https://github.com/mtm5913/Career-Research/issues/1).
+- **November 17 reviewer response:** Retained the Deltek-aligned target reader; added the anonymized Spotify excerpt-to-implication trace and exact two-method requirement; kept Olive testing planned. [Resolved source/trace issue ↗](https://github.com/mtm5913/Career-Research/issues/5). Reviewer feedback is distinct from a new participant session.
+- **December 1 Build:** Introduction, target role, navigation and in-progress case labels checked; production build and 406 references passed. [Original dated record ↗](https://github.com/mtm5913/Career-Research/blob/dc1ca5279dac51f39992f2b4c0b8795a4d6fa079/docs/plan.md#build-review-december-1-2026).
+- **December 2 Checked release:** Hosted keyboard activation opened project evidence; 390 × 844 desktop browser emulation showed readable wrapping without horizontal overflow. Fieldlight opened without sign-in; LinkedIn reached a sign-in wall. These were AI-executed interface checks, not physical-phone or participant tests. [Detailed check record ↗](https://github.com/mtm5913/Career-Research/blob/main/evidence/portfolio-checks-2026-12-02.md).
+- **December 6–7 Improve:** [Fix, publication and recheck evidence ↗](https://github.com/mtm5913/Career-Research/blob/main/evidence/portfolio-improve-2026-12-06.md). Later app and group changes retain their own dated evidence in the project records.
+
+[Original Plan and stage history ↗](https://github.com/mtm5913/Career-Research/blob/dc1ca5279dac51f39992f2b4c0b8795a4d6fa079/docs/plan.md) preserves the historical outline and superseded states.
+
+</details>
+
+<span id="build-review-december-1-2026"></span><span id="checked-release-december-2-2026"></span>
+
+**2. Individual RAG app + technical research:** [Fieldlight’s technical record, evaluation and checks ↗](https://mtm5913.github.io/RAG-Research/overview.html#improve-2026-12-06). Technical app evidence remains in that record; team work remains in the group review.
+
+## Sources and help {#sources}
+
+The three original employer postings above support this comparison. I separated required from preferred qualifications and retained unresolved eligibility. The full reflection and raw participant records remain private. AI assisted research organization, code, documentation and the checks explicitly labeled AI-executed; my decisions and contributions are identified in the portfolio.
+
+[Career research handout ↗](https://kaw393939.github.io/is373-studio/handouts/career-research.html) · [Instructor example used for the original structure ↗](https://github.com/kaw393939/ai-career-research) · [Site code and deployment checks ↗](https://github.com/mtm5913/Career-Research)

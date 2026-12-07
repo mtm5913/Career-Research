@@ -20,3 +20,16 @@
  .research-home .hero{grid-template-columns:minmax(0,1fr)}
  .research-home .hero h1{font-size:clamp(32px,8vw,40px)}
 }
+
+/* Two-page site: a calm reading column and optional evidence. */
+.simple-intro{padding:16px 0 12px}.simple-intro .page-label{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--vp-c-brand-1)}
+.simple-intro h1{font-family:Manrope,sans-serif;font-weight:500;letter-spacing:-.035em;line-height:1.2;font-size:clamp(32px,5vw,46px)}
+.vp-doc .case-detail{margin:20px 0 30px;border:1px solid var(--vp-c-divider);border-radius:8px;padding:0 20px;background:rgba(255,255,255,.18)}
+.vp-doc .case-detail>summary{cursor:pointer;padding:17px 0;font-weight:600;line-height:1.5;list-style:revert;color:var(--vp-c-brand-1)}
+.vp-doc .case-detail[open]>summary{border-bottom:1px solid var(--vp-c-divider);margin-bottom:16px}
+.vp-doc .case-detail summary:focus-visible{outline:3px solid var(--vp-c-brand-1);outline-offset:4px}
+.vp-doc .case-detail>h3{font-size:20px;margin-top:28px}.vp-doc h2{scroll-margin-top:90px}.vp-doc details{scroll-margin-top:90px}
+.legacy-notice{max-width:650px;margin:90px auto;padding:24px}.vp-doc table{max-width:100%;overflow-x:auto}.vp-doc a{overflow-wrap:anywhere}
+@media(max-width:600px){.vp-doc .case-detail{padding:0 14px}.simple-intro h1{letter-spacing:-.025em}}
+
+.vp-doc [id]{scroll-margin-top:110px}

@@ -1,5 +1,10 @@
 ---
 layout: page
-title: Exploring the work behind AI-related careers
+search: false
+head:
+  - - meta
+    - name: robots
+      content: noindex
 ---
-<ResearchHome />
+
+<LegacyRedirect to="/portfolio.html" />

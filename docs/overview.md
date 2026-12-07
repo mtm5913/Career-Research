@@ -26,7 +26,7 @@ I compared three original employer postings to decide what direction fits my int
 | Role family / employer | Work and AI use | My current evidence and main gap |
 |---|---|---|
 | UX research using AI — **Deltek** | Conduct studies, synthesize findings and maintain research knowledge; AI supports synthesis and discovery | [Spotify interviews ↗](./portfolio.html#spotify). Need a completed second research method. |
-| Forward deployed engineering — **Provectus** | Discover customer workflows; build, evaluate and deploy LLM/retrieval solutions | [Olive decisions and review ↗](./portfolio.html#olive). Need independent programming, retrieval and delivery skills. |
+| Forward deployed engineering — **Provectus** | Discover customer workflows; build, evaluate and deploy LLM/retrieval solutions | [Olive App Studio ↗](./portfolio.html#olive): AI-coached specifications, branding, accounts and permission checks. Need independent programming and delivery skills. |
 | AI product engineering — **Anthropic** | Turn user needs into full-stack product features and improve computer-use agent reliability | [Diary-study opportunities ↗](./portfolio.html#diary). Need implementation and validation with users. |
 
 **UX research versus AI product engineering:** Both connect user needs to changes. Research emphasizes study design and reliable interpretation; product engineering adds implementation and production ownership. UX research best matches my current interests and evidence. FDE is the required engineering reference and adds a customer-delivery comparison.
@@ -86,7 +86,7 @@ The [Spotify activity](./portfolio.html#spotify) demonstrates interviews and qua
 - **Three tasks:** Understand workflows; build LLM/retrieval systems; evaluate/deploy.
 - **Excerpt, What You'll Need:** “Hands-on Claude Code basics”.
 - **Eligibility:** Degree unfinished; HCI acceptance not explicit.
-- **Activity/gap/action:** Olive AI-assisted development/review; independent programming and cloud delivery missing; trace a request and reproduce a check by Nov 12.
+- **Activity/gap/action:** Olive APP-001–003: AI-assisted branding, account flows and server-enforced roles, with my decisions and browser observations. Independent programming and cloud delivery remain gaps. Dated action: Nov 12 target, clarified December 7 to trace an App Studio request and explain an account/permission check.
 
 
 </details>
@@ -131,13 +131,13 @@ The [Spotify activity](./portfolio.html#spotify) demonstrates interviews and qua
 
 ## Development actions {#next-actions}
 
-These retain the original dated actions. Outcomes are not assumed because the target dates have passed.
+Original target dates are retained; Olive’s action scope was clarified December 7 to match APP-001–003. Outcomes are not assumed because the target dates have passed.
 
 | Target date (2026) | Next action from the research | Evidence to record |
 |---|---|---|
 | Nov 8 | Define five Olive tasks and expected behavior | Task list and expected outcomes |
 | Nov 10 | Draft a usability protocol and map a diary-study proposal to an observation | Protocol; observation-to-decision trace |
-| Nov 12 | Trace retrieval and reproduce a missing-evidence check | Explanation, actual output and limits |
+| Nov 12 | Trace an Olive application request and explain an account/permission check | Request path, observed result and limits |
 | Nov 17 | Bring the Plan record together | Employer comparison, target reader and layout choice |
 
 Current priority: develop a second research method and independently explain technical behavior. The completed bounded portfolio/app peer checks do not automatically establish a formal second-method study.

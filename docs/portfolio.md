@@ -244,45 +244,33 @@ Prototype one intention prompt, compare it with a version without the prompt, an
 </details>
 
 <details class="case-detail" id="olive">
-<summary>Olive — earlier AI-assisted learning project</summary>
+<summary>Olive — App Studio: branding, accounts and permissions</summary>
 
-A FastAPI learning application exploring source-grounded food questions and a friendly, understandable interaction flow.
+Olive is a **local FastAPI App Studio project** completed with an AI coach through APP-001–003. It explores a friendly companion brand and clear account/access flows. Deployment was not required for this assignment.
 
-[View the GitHub repository](https://github.com/mtm5913/my-app-studio) · [Read the learning record](https://github.com/mtm5913/my-app-studio/blob/main/LEARNING.md) · [Inspect RAG/streaming PR #8](https://github.com/mtm5913/my-app-studio/pull/8)
+[App repository ↗](https://github.com/mtm5913/my-app-studio) · [Agreed specifications and lesson evidence ↗](https://github.com/mtm5913/my-app-studio/blob/main/SPEC.md) · [My learning record ↗](https://github.com/mtm5913/my-app-studio/blob/main/LEARNING.md)
 
-### Problem and direction
+### What I built with AI assistance
 
-I wanted Olive to feel like a helpful companion. During browser review, I requested that answers appear above the question composer, making room for follow-up questions below. I also chose behavior for missing information: explain the source gap rather than invent an answer.
+| Lesson | Agreed feature | My decisions and actual observations | Implementation evidence |
+|---|---|---|---|
+| APP-001 | Branded FastAPI homepage | Chose Olive’s companion direction and soft greens; requested friend-focused wording and kept the revision because it matched the intended feel | [Issue #1](https://github.com/mtm5913/my-app-studio/issues/1) · [Merged PR #2](https://github.com/mtm5913/my-app-studio/pull/2) |
+| APP-002 | Signup, login, private dashboard and logout | Chose the intended public/private flow; after logging out and revisiting Member space, reported being returned to login; kept the flow because it behaved as intended | [Issue #3](https://github.com/mtm5913/my-app-studio/issues/3) · [Merged PR #4](https://github.com/mtm5913/my-app-studio/pull/4) |
+| APP-003 | Server-enforced member/admin permissions | Predicted a member’s direct admin request should be denied; observed the member-denial message, then the admin page after AI promoted the test account through the trusted local command | [Issue #5](https://github.com/mtm5913/my-app-studio/issues/5) · [Merged PR #6](https://github.com/mtm5913/my-app-studio/pull/6) |
 
-### My contribution—and AI's
+### Connection to Provectus
 
-I chose branding and intended behavior, requested copy and layout revisions, tried browser flows, interpreted selected checks with coaching, and decided whether to keep changes. **AI proposed implementation approaches, wrote the code, and ran automated tests.** This is not a claim of unaided programming or professional production experience.
+The saved **Associate Forward Deployed Engineer** posting asks for AI-assisted project experience, programming fundamentals and communication. Olive gives a bounded example of working with an AI coach: turn intended behavior into a short specification, inspect the resulting interface, explain an actual check and decide whether to keep the change. Its account/permission work also gave me practice reasoning about allowed and denied requests.
 
-### How the application works
+The strongest evidence is my recorded decision → browser observation → explanation, rather than ownership of AI-written code. Independent programming and delivery skills remain development gaps; these local lessons do not establish professional implementation or customer-deployment experience.
 
-The repository documents a small collection of attributed USDA passages, local lexical retrieval, citations, and streaming OpenAI responses through FastAPI. It also includes accounts and server-enforced member/admin access. Conversation state is described as tab-local.
+### Checks, contribution and limits
 
-The app repository is separate from [my server studio](https://github.com/mtm5913/my-server-studio), which concerns server/proxy work. 
+The App Studio SPEC records **111 foundation tests, 18 cumulative contracts and two Chromium journeys** for APP-003, plus [both successful post-merge CI jobs](https://github.com/mtm5913/my-app-studio/actions/runs/40970219946). Checks covered direct member denial, admin access and permission changes for an existing session. These are existing lesson records, not tests rerun for this portfolio update.
 
-### A traceable iteration
+I chose the experience direction, supplied predictions, inspected browser behavior and explained selected outcomes. AI proposed implementation details, wrote code using the prepared security helpers, executed automated checks and promoted the local test account. My account-flow self-review was not an independent usability study or a production-security certification.
 
-| Stage | Evidence in the learning record |
-|---|---|
-| Intended experience | A companion-style interaction and clear account navigation |
-| Observation | I wanted the answer above the composer |
-| Revision | AI implemented the requested layout change |
-| Review | I confirmed the revised order matched my intended flow |
-| Limit | This was self-review, not an independent peer usability study |
-
-### Recorded checks
-
-PR #8 reports 139 foundation tests, 18 contracts, and three Chromium journeys, including source links, follow-ups, cancellation, errors, and narrow layout. The PR showed two passed CI checks when inspected on November 4, 2026.
-
-Those are repository records, not tests rerun for this research record. Provider calls in automated tests are mocked. A small corpus and prompt-based grounding cannot guarantee that every generated statement is supported.
-
-### Next learning step
-
-Trace a question through retrieval, inspect an unsupported-answer case, and run a real-user usability session. Document one change and a retest before claiming an evaluated improvement.
+**Next learning step:** independently explain the signup/login/logout path and demonstrate why hiding an admin link alone does not protect a server route. A future usability study would require real observations, a justified change and a retest.
 
 </details>
 

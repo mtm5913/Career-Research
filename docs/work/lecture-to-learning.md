@@ -1,41 +1,70 @@
-<span class="status">IS373 shared content system · Working synthetic release</span>
+# Lecture to Learning: materials students can check against their source
 
-# Lecture to Learning
+*By Megan McNeal · Group Content System · Prepared December 7, 2026*
 
-A teacher-controlled workflow for turning an authorized written transcript into exact cited study materials, reviewed publication and a searchable library.
 
-[Open hosted teacher desk](https://lecture.megan373lab.xyz/) · [Prepared reader output](https://lecture.megan373lab.xyz/library/JWLJHSWfASrYsEYtM6ZIuA) · [Group repository](https://github.com/mtm5913/lecture-to-learning)
+[Try the teacher desk](https://lecture.megan373lab.xyz/) · [Read an approved guide](https://lecture.megan373lab.xyz/library/JWLJHSWfASrYsEYtM6ZIuA) · [Compare the guide with its source](https://lecture.megan373lab.xyz/review.html?library=JWLJHSWfASrYsEYtM6ZIuA) · [Project code](https://github.com/mtm5913/lecture-to-learning) · [Shared team record](https://github.com/mtm5913/lecture-to-learning#checked-release)
 
-## My contribution
+## The reader and the problem
 
-I selected educational-content publishing, defined the lecture → corrected transcript → learning-material workflow, supplied earlier RAG research, directed the combined design and AI-assisted Build/release preparation, and clarified teacher-controlled approval. AI implemented the code and executed the automated checks; those are not independent coding or test execution claims about me.
+Our intended reader is a student revisiting a lecture. A study guide is useful only if the student can find the explanation behind it, and a teacher needs a way to inspect and approve the materials before students use them. Those needs guided our design; we have not completed a teacher/student usefulness study.
 
-I completed a [bounded personal walkthrough on December 6](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/megan-walkthrough-2026-12-06.md): imported and reimported the synthetic source, compared guide wording with passages, approved the draft, opened reader citations and tried a missing title. The output preserved the exact source wording. I expected paraphrasing and identified its absence as a product gap; I did not test a working paraphrase feature.
+I chose educational-content publishing: a teacher supplies a lecture, and the system prepares reviewable learning materials. Our original goal includes recording and transcription. The working checkpoint starts with a written transcript and produces exact cited extracts or fixed question prompts. It does not yet listen to a lecture or write an AI summary.
 
-[Actual member contributions and cross-checks](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/CHECKED-RELEASE.md#actual-member-contributions-and-cross-checks) · [My research contribution](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/research-notes.md)
+## One source through the working system
 
-## Team attribution and design decision
+Our demonstration source is an [AI-authored synthetic lecture](https://github.com/mtm5913/lecture-to-learning/blob/integrated-library-2026-12-06/fixtures/lecture-script.md). It contains no real teacher or student data, and its permission basis is project-authored synthetic material for a public demonstration. The [source manifest](https://github.com/mtm5913/lecture-to-learning/blob/integrated-library-2026-12-06/fixtures/source-manifest.json) records provenance and hashes. Its timestamps are illustrative, not measured audio.
 
-Daniel contributed the searchable-library proposal, learning cards, source/version filters, mobile citation usability, renewed review after source changes and PostgreSQL/pgvector as a candidate. His design contribution is distinct from implementation or a personal integrated-system check.
+The teacher loads the transcript, inspects the origin and permission basis, confirms permission and imports it. The server stores the source and its version in SQLite, preserving six headed passages. Preparing a guide creates six exact extracts linked to those passages. The teacher inspects the evidence and enters a review note before approving publication. The teacher can approve materials from their own lecture.
 
-The combined workflow gives teachers control over approval and keeps source/version evidence beside learning material. A teacher may approve their own lecture; teammates reviewing project work is a separate requirement. The implemented first release uses exact extracts from a short synthetic transcript rather than generated paraphrases, preserving wording while the broader workflow is checked.
+Students use a read-only library link. Daniel’s integrated evidence desk lets them filter by source/version and compare the published text with the cited passage. Editing access belongs to the teacher workspace’s browser cookie; the reader link grants no editing or approval permission. This demonstration has no institutional login or class roster, so public links are only for permitted non-sensitive material. Changing the source withdraws the old publication until the new version is prepared and approved.
 
-[Design provenance](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/combined-decision.md) · [Executed full-context versus keyword comparison](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/build-alternative.md)
+## An output a reader can verify
 
-## Working release and evidence
+In the [approved guide’s evidence desk](https://lecture.megan373lab.xyz/review.html?library=JWLJHSWfASrYsEYtM6ZIuA), open **F01-v1-p05**. It explains that a timestamp helps locate audio but does not guarantee transcription accuracy. The published extract and cited transcript passage can be compared directly. Names, numbers and negations deserve particular attention.
 
-The repository inspected December 6 identifies release `checked-release-2026-12-04`, pinned implementation commit `c66281e9a332b1741dbe861b60dc731e97246b18`. The earlier December 2 portfolio described the historical Plan; it has been updated to reflect the working release.
+A reader can verify that the displayed extract preserves the supplied transcript wording and identifies its source/version. That does not establish that the original lecture is true or correctly transcribed. There is no original audio for this synthetic example. A missing or mismatched citation, a changed source version, an error in the transcript or absent evidence should make a person pause before using or publishing the material. Approval records a review decision; it is not proof of factual truth.
 
-Working scope: synthetic transcript import and repeat-import detection → six preserved passages → exact cited guide or template questions → teacher-role review/approval → searchable read-only library. Source corrections withdraw affected output until renewed approval.
+## Why this architecture
 
-- [Source fixture](https://github.com/mtm5913/lecture-to-learning/blob/checked-release-2026-12-04/fixtures/lecture-script.md) and [permission manifest](https://github.com/mtm5913/lecture-to-learning/blob/checked-release-2026-12-04/fixtures/source-manifest.json): AI-authored synthetic text, illustrative timestamps, no real lecture recording.
-- [Shared Checked release record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/CHECKED-RELEASE.md): links 13 unit tests, 36 hosted assertions and 36 fresh-checkout assertions. These are the group's recorded automated results, not new portfolio executions.
-- [Exact-version setup and code](https://github.com/mtm5913/lecture-to-learning/tree/checked-release-2026-12-04) and [runtime version](https://lecture.megan373lab.xyz/api/version).
+Our research compared vector passage retrieval with an evidence-linked concept graph. Vectors are a candidate for finding differently worded questions; a graph could support relationships across concepts. The [research record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/research-notes.md) links original technical sources and my earlier notes. The [graph alternative](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/alternative-comparison.md) was a paper exercise, not a running graph engine. Vector retrieval was the provisional direction in the Plan, with graph retrieval reserved for questions that justify it.
 
-## Limits and next work
+For the implemented short-source path, we compared complete-transcript evidence with keyword top-three retrieval. The [actual experiment](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/build-alternative.md) found that keyword search missed the intended evidence for a paraphrased timestamp question, while complete context retained it. Complete context also returned irrelevant passages for an absent topic. We retained all six passages for guide preparation and kept keyword search as an inspection aid with an explicit no-match response. These bounded fixture results do not establish general retrieval accuracy.
 
-Audio transcription, generated paraphrases, vector/graph retrieval and institution-managed student authentication are unimplemented. My walkthrough supports a bounded synthetic workflow; it does not establish classroom usefulness or paraphrase accuracy. Daniel’s personal integrated-system check, outside group review and presentation remain pending in the shared record.
+The working release uses relational source/version/review records, exact extracts and lexical search. **Neither vector nor graph retrieval is implemented.** A longer lecture and independent questions would be needed to evaluate whether semantic retrieval adds enough value. That is an unfinished part of our original direction.
 
-This case study documents the current scope and my contribution. The team submission remains in the group review. Future product work should address the paraphrasing expectation with supported-output checks before claiming that capability.
+## What I checked
 
-[Portfolio peer issue and fix record](../plan#improve-december-6-2026) · [Return to portfolio](../portfolio)
+In my [December 6 walkthrough](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/megan-walkthrough-2026-12-06.md), I inspected the source and permission information, imported the synthetic lecture, imported it again and saw the existing source reused. I prepared a guide, compared its wording with the sources, approved it and saw citations in the reader library. Leaving the title blank produced the browser’s required-field message.
+
+I expected paraphrases, but the guide contained exact transcript extracts, as the page stated. That showed me a real limit: I could check preserved wording, but I could not evaluate paraphrasing because that feature does not exist. My walkthrough predates the newly integrated evidence desk; I have not yet supplied a personal retest of that screen.
+
+The integrated release also has [13 Python unit tests](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/integration-unit-2026-12-06.txt), [11 component state checks](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/integration-reader-state-2026-12-06.txt) and [43 hosted HTTP assertions](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/integration-hosted-2026-12-06.json). A [fresh tagged checkout](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/integration-clean-checkout-2026-12-06.json) passed the same 43 assertions. These were AI-executed checks, not tests I personally ran. They cover repeat imports, invalid inputs, permissions, publication/version handling and component behavior; they do not prove educational usefulness or paraphrase quality.
+
+## Review findings and what changed
+
+The AI-assisted review of Daniel’s first component, posted with my authorization, found three concrete problems:
+
+- [Issue 1: old evidence reappeared after a failed refresh](https://github.com/dan38-cmyk/Group-Content-System/issues/1). The fixed version clears old evidence and disables filters after failure.
+- [Issue 2: question prompts were omitted](https://github.com/dan38-cmyk/Group-Content-System/issues/2). Prompts now appear separately from source quotations and are included in search.
+- [Issue 3: malformed library IDs fell back to a saved snapshot](https://github.com/dan38-cmyk/Group-Content-System/issues/3). Invalid live links now show an error; snapshot mode requires an explicit choice.
+
+Daniel supplied [the fixes](https://github.com/dan38-cmyk/Group-Content-System/commit/5dd7fc537eee4ca2a5de00246f3f6f15ef84be9d), and that fixed component was integrated into our release. The state regressions passed, and AI checked the combined source trace in the browser. This is an actual issue → change → automated retest record. It is not a completed independent human peer-review cycle. The offered outside-group review still needs its actual feedback, decision and any change/retest recorded.
+
+## My contribution and our combined result
+
+I chose the lecture workflow, brought my earlier RAG research, clarified teacher self-approval and directed the AI-assisted build and integration in my repository. My personal check is the walkthrough described above. Daniel contributed the searchable-library design, source/version review requirements, the read-only evidence desk and the three component fixes. [Our full contribution record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/COMBINED-CONTRIBUTIONS.md) distinguishes our work from AI assistance and identifies pending human checks.
+
+The combined result is one path from a permitted transcript to teacher-approved materials that students can inspect beside their cited passages. AI assisted with code, deployment, documentation and automated checks. Neither student is credited with AI-only test execution.
+
+## Portfolio peer review
+
+[Portfolio issue #6](https://github.com/mtm5913/Career-Research/issues/6) identified an outdated group-project card and missing demo link. I updated the card and case study; [the same-task recheck passed](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179). Daniel checked alongside AI, as clarified by Megan on December 7; AI operated the browser. The role, Spotify skill evidence, current group status and demo were findable. That portfolio walkthrough and retry are complete with AI assistance; this is separate from the integrated group-system reviews described above.
+
+## What remains unfinished
+
+Audio capture, speech-to-text, AI paraphrasing and vector/graph retrieval remain unbuilt. Illustrative timestamps do not verify real audio. Production identity/class access, recovery and abuse controls are also outside this checkpoint. I still need to personally retest the integrated desk; Daniel needs to report his own check of the teacher workflow. Independent human feedback and the in-class presentation have not been recorded as completed.
+
+The [pinned integrated release and reproducible setup](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/CHECKED-RELEASE.md) let another person run the same version. I will keep this portfolio article at the same URL as actual Improve feedback and retests are added.
+
+[Return to portfolio](../portfolio) · [Portfolio review record](../plan#improve-december-6-2026)

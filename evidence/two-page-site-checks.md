@@ -12,3 +12,7 @@ Local production build passed; 202 internal links/assets passed before the curre
 Final local production build: passed; 221 internal links/assets and 59 two-page fragment destinations validated. Fresh preview browser confirmed legacy employer URL preserved the exact two-method anchor and opened its disclosure; the logo retained the GitHub Pages base path. Keyboard Enter opened the group case and exposed the actual feedback/change/check section. Final expanded portfolio at390px had375px document width. Temporary viewport reset.
 
 The integrated group case was updated from the published lecture-workspace-2026-12-07 record: 5 prepared psychology points/10 questions, scoped workspace, teacher editing and renewed approval, actual Megan feedback and pending human retry, AI check attribution. No group runtime change was made by this consolidation.
+
+## Published verification
+
+Consolidation commit `ae75915`: [GitHub Pages build/deployment47895475000](https://github.com/mtm5913/Career-Research/actions/runs/47895475000) completed successfully. AI inspected the hosted portfolio with exactly Portfolio/Career Research in the main navigation, followed Career Research and opened Deltek’s qualification disclosure with Enter. The old `/work/lecture-to-learning.html` URL redirected to `/portfolio.html#lecture-to-learning`; keyboard Enter opened its current embedded article and actual feedback/change/check section. These are verification of the site consolidation, not a new classmate study.

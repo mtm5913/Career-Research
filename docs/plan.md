@@ -158,4 +158,8 @@ The IS375 diary study remains a separate coursework example. Team delivery still
 
 **Checked:** Current group repository and contribution/walkthrough records were inspected to correct the stale Plan description. Portfolio build, publication and link checks are recorded in the [Improve check record](https://github.com/mtm5913/Career-Research/blob/main/evidence/portfolio-improve-2026-12-06.md).
 
-**Next — real classmate retry pending:** Ask the classmate to name the target role, find one skill and its supporting work, and open the group demo. Record their actual observation after the fix and whether they can distinguish current contribution from pending features. No personal peer walkthrough or post-fix human retry is claimed yet; keep issue #6 open until this evidence is recorded.
+**Next — real classmate retry pending:** Ask the classmate to name the target role, find one skill and its supporting work, and open the group demo. Record their actual observation after the fix and whether they can distinguish current contribution from pending features. No personal peer walkthrough or post-fix human retry is claimed yet. The reported UI defect can be closed separately from this remaining course requirement.
+
+### Posted same-task recheck — reviewed December 7
+
+[Daniel’s December 6 recheck comment](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179) reports PASS: target role and Spotify skill evidence remained easy to find; the updated group card linked the working demo and the case study distinguished built extraction/review/library behavior from unbuilt transcription/paraphrasing. The comment explicitly says AI operated the browser at Daniel’s request, and does not claim his separate personal walkthrough. This resolves the reported card defect; the real-classmate observation requirement remains pending.

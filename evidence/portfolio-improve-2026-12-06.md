@@ -1,0 +1,9 @@
+# Portfolio Improve checks — December 6, 2026
+
+Issue: https://github.com/mtm5913/Career-Research/issues/6
+
+AI inspected the current shared repository and Megan’s recorded walkthrough, then updated the portfolio card and case study. The shipped release and contribution are linked directly; historical Plan-only claims were removed from the current description. Group tests are attributed to their original records, not rerun as portfolio checks.
+
+Local (AI-executed): `pnpm run check` passed; production build and 453 internal links/assets. The generated group page includes the direct demo, reader output and contribution links; the generated Plan contains the explicit Improve anchor.
+Hosted group runtime (AI HTTP check): `/api/version` returned release `checked-release-2026-12-04`, matching expected/runtime fingerprints and `integrity_ok: true`; mode explicitly says extractive transcript, no speech-to-text or model generation. Portfolio publication verification follows the deployment; no fresh browser or human interaction check is claimed here.
+Real classmate walkthrough and same-task retry: pending; the issue explicitly attributes browser operation to AI at Daniel’s request.

@@ -146,3 +146,16 @@ The IS375 diary study remains a separate coursework example. Team delivery still
 **Next:** Continue the unfinished group implementation and record actual contribution/results when available. A LinkedIn message was not sent. Continue with the technical record for application persistence, repeat import and permission checks.
 
 [2. RAG app + technical research — checked release](https://mtm5913.github.io/RAG-Research/overview.html#checked-release-2026-12-02)
+
+
+## Improve — December 6, 2026 {#improve-december-6-2026}
+
+**1. Portfolio + career research**
+
+**Changed:** [Peer issue #6](https://github.com/mtm5913/Career-Research/issues/6) identified an outdated Lecture to Learning card and missing direct demo. Updated the card and group case study with the working synthetic release, direct teacher-desk/reader links, my documented contribution and December 6 walkthrough. Kept exact extraction distinct from unbuilt paraphrasing and audio transcription. The individual Fieldlight case remains linked separately.
+
+**Review attribution:** Daniel’s December 6 issue reports that the target role and Spotify interview-to-finding evidence were findable, but explicitly states AI operated the browser at his request. This is AI-assisted issue evidence, not proof Daniel personally completed the required walkthrough.
+
+**Checked:** Current group repository and contribution/walkthrough records were inspected to correct the stale Plan description. Portfolio build, publication and link checks are recorded in the [Improve check record](https://github.com/mtm5913/Career-Research/blob/main/evidence/portfolio-improve-2026-12-06.md).
+
+**Next — real classmate retry pending:** Ask the classmate to name the target role, find one skill and its supporting work, and open the group demo. Record their actual observation after the fix and whether they can distinguish current contribution from pending features. No personal peer walkthrough or post-fix human retry is claimed yet; keep issue #6 open until this evidence is recorded.

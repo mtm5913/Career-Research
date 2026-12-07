@@ -1,31 +1,41 @@
-<span class="status">IS373 shared content system · Design contribution · Case study in progress</span>
+<span class="status">IS373 shared content system · Working synthetic release</span>
 
 # Lecture to Learning
 
-A proposed teacher-controlled workflow for turning authorized lectures into reviewed study materials and a searchable class library.
+A teacher-controlled workflow for turning an authorized written transcript into exact cited study materials, reviewed publication and a searchable library.
 
-[Group repository](https://github.com/mtm5913/lecture-to-learning) · [Shared project record](https://github.com/mtm5913/lecture-to-learning/blob/main/README.md) · [Documented contributions](https://github.com/mtm5913/lecture-to-learning/blob/d65d5f996288a7f80511e3d6d8162ccac66d5e57/README.md#owners-and-contributions)
+[Open hosted teacher desk](https://lecture.megan373lab.xyz/) · [Prepared reader output](https://lecture.megan373lab.xyz/library/JWLJHSWfASrYsEYtM6ZIuA) · [Group repository](https://github.com/mtm5913/lecture-to-learning)
 
 ## My contribution
 
-The repository credits me with selecting educational-content publishing, defining the lecture → corrected transcript → learning-material workflow, supplying prior vector/graph/RAG notes, directing the combined design, and clarifying teacher-controlled approval.
+I selected educational-content publishing, defined the lecture → corrected transcript → learning-material workflow, supplied earlier RAG research, directed the combined design and AI-assisted Build/release preparation, and clarified teacher-controlled approval. AI implemented the code and executed the automated checks; those are not independent coding or test execution claims about me.
 
-My assigned guide/citation and approval/evaluation work is a **working split**, not proof of implementation. The record distinguishes existing planning contributions from proposed tasks.
+I completed a [bounded personal walkthrough on December 6](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/megan-walkthrough-2026-12-06.md): imported and reimported the synthetic source, compared guide wording with passages, approved the draft, opened reader citations and tried a missing title. The output preserved the exact source wording. I expected paraphrasing and identified its absence as a product gap; I did not test a working paraphrase feature.
+
+[Actual member contributions and cross-checks](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/CHECKED-RELEASE.md#actual-member-contributions-and-cross-checks) · [My research contribution](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/research-notes.md)
 
 ## Team attribution and design decision
 
-Daniel contributed the learning-library proposal, learning cards, version/source filters, mobile citation usability, renewed review after source changes, and PostgreSQL/pgvector as a candidate. These contributions are credited rather than presented as my work.
+Daniel contributed the searchable-library proposal, learning cards, source/version filters, mobile citation usability, renewed review after source changes and PostgreSQL/pgvector as a candidate. His design contribution is distinct from implementation or a personal integrated-system check.
 
-The combined decision allows a teacher to approve material from their own lecture. That application rule is separate from the teammates' requirement to review each other's project changes.
+The combined workflow gives teachers control over approval and keeps source/version evidence beside learning material. A teacher may approve their own lecture; teammates reviewing project work is a separate requirement. The implemented first release uses exact extracts from a short synthetic transcript rather than generated paraphrases, preserving wording while the broader workflow is checked.
 
-[Combined decision and provenance](https://github.com/mtm5913/lecture-to-learning/blob/d65d5f996288a7f80511e3d6d8162ccac66d5e57/docs/combined-decision.md) · [My research contribution](https://github.com/mtm5913/lecture-to-learning/blob/d65d5f996288a7f80511e3d6d8162ccac66d5e57/docs/research-notes.md)
+[Design provenance](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/combined-decision.md) · [Executed full-context versus keyword comparison](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/build-alternative.md)
 
-## Available evidence and current status
+## Working release and evidence
 
-**Repository inspected December 2, 2026 at commit `d65d5f9`.** Its README lists no demo and labels implementation/acceptance checks not run. The available evidence is the shared plan and contribution record; a working group application is not claimed by this case study. Synthetic examples are illustrative, not real lecture recordings or executed application results.
+The repository inspected December 6 identifies release `checked-release-2026-12-04`, pinned implementation commit `c66281e9a332b1741dbe861b60dc731e97246b18`. The earlier December 2 portfolio described the historical Plan; it has been updated to reflect the working release.
 
-AI assisted with adapting prior notes, drafting and prepared examples. The research record identifies that help; it is not relabeled as independent reading or implementation.
+Working scope: synthetic transcript import and repeat-import detection → six preserved passages → exact cited guide or template questions → teacher-role review/approval → searchable read-only library. Source corrections withdraw affected output until renewed approval.
 
-The next step is to replace planned states with actual implementation, authorized-source and review evidence as the group completes them. The group submission remains in the separate group review; this individual portfolio page explains my contribution and points to the shared record.
+- [Source fixture](https://github.com/mtm5913/lecture-to-learning/blob/checked-release-2026-12-04/fixtures/lecture-script.md) and [permission manifest](https://github.com/mtm5913/lecture-to-learning/blob/checked-release-2026-12-04/fixtures/source-manifest.json): AI-authored synthetic text, illustrative timestamps, no real lecture recording.
+- [Shared Checked release record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/CHECKED-RELEASE.md): links 13 unit tests, 36 hosted assertions and 36 fresh-checkout assertions. These are the group's recorded automated results, not new portfolio executions.
+- [Exact-version setup and code](https://github.com/mtm5913/lecture-to-learning/tree/checked-release-2026-12-04) and [runtime version](https://lecture.megan373lab.xyz/api/version).
 
-[Shared planned stories and checks](https://github.com/mtm5913/lecture-to-learning/blob/d65d5f996288a7f80511e3d6d8162ccac66d5e57/README.md#stories-and-evaluation) · [Return to portfolio](../portfolio) · [Portfolio check record](../plan#checked-release-december-2-2026)
+## Limits and next work
+
+Audio transcription, generated paraphrases, vector/graph retrieval and institution-managed student authentication are unimplemented. My walkthrough supports a bounded synthetic workflow; it does not establish classroom usefulness or paraphrase accuracy. Daniel’s personal integrated-system check, outside group review and presentation remain pending in the shared record.
+
+This case study documents the current scope and my contribution. The team submission remains in the group review. Future product work should address the paraphrasing expectation with supported-output checks before claiming that capability.
+
+[Portfolio peer issue and fix record](../plan#improve-december-6-2026) · [Return to portfolio](../portfolio)

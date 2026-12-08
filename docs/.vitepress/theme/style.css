@@ -87,3 +87,6 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}
 .VPNavBar:has(.VPNavBarTitle .title:is(:hover,:focus-visible)){background:linear-gradient(90deg,#dfceb0 0px,#dfceb0 112px,#ebdfcb 164px,#f7f4ec 230px)!important}
 @media(max-width:600px){.VPNavBar:has(.VPNavBarTitle .title:is(:hover,:focus-visible)){background:linear-gradient(90deg,#dfceb0 0px,#dfceb0 94px,#ebdfcb 140px,#f7f4ec 200px)!important}}
 @media(prefers-reduced-motion:reduce){.VPNavBarTitle .logo{transition:none}.VPNavBarTitle .title:is(:hover,:focus-visible) .logo{transform:none}}
+
+/* Keep skill-first project descriptions readable in the page index. */
+.VPDocOutlineItem .outline-link{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.5}

@@ -12,7 +12,7 @@ My coursework shows interviewing, qualitative analysis and turning observations 
 
 <p class="section-eyebrow">01 / SPOTIFY · INTERVIEWING + SYNTHESIS</p>
 
-## What makes Premium worth it? {#spotify}
+## Interviews & synthesis — Spotify {#spotify}
 
 **My work:** Two semi-structured interviews and thematic annotations. **Status:** Coursework evidence; a proposed design response has not been implemented or tested.
 
@@ -85,7 +85,7 @@ The original coursework guide uses the word “surveys,” but the supplied tran
 
 <p class="section-eyebrow">02 / INDIVIDUAL PROJECT</p>
 
-## Fieldlight {#fieldlight}
+## RAG app — Fieldlight {#fieldlight}
 
 A photography question-answering learning project with inspectable sources. **My work:** chose the audience, scope and experience priorities; supplied research notes and reviewed results. AI implemented code and ran the checks labeled AI-executed.
 
@@ -128,7 +128,7 @@ Broader relevance and source-support evaluation, permission review for Canon mat
 
 <p class="section-eyebrow">03 / TEAM PROJECT</p>
 
-## Lecture to Learning {#lecture-to-learning}
+## Educational content system — Lecture to Learning {#lecture-to-learning}
 
 A teacher-controlled path from a permitted transcript to reviewed learning materials and an inspectable library. **My work:** lecture workflow, earlier RAG research, teacher-approval requirements and direction of the AI-assisted build. Daniel contributed the library and evidence desk; AI assisted implementation, deployment and automated checks.
 
@@ -205,7 +205,7 @@ No recording/speech-to-text, institutional sign-in/class roster, graph engine, i
 
 </details>
 
-## More coursework {#diary}
+## Research to design opportunities — Diary study {#diary}
 
 **Social-media diary study:** I created all eight design opportunities from our group’s findings, including intention prompts, timers and notification controls. The study and analysis were group work; my proposals are unimplemented and unvalidated.
 
@@ -256,8 +256,10 @@ Prototype one intention prompt, compare it with a version without the prompt, an
 
 </details>
 
-<details class="case-detail" id="olive">
-<summary>Olive — App Studio: branding, accounts and permissions</summary>
+## AI-assisted app development — Olive {#olive}
+
+<details class="case-detail">
+<summary>Read the App Studio case study</summary>
 
 Olive is a **local FastAPI App Studio project** completed with an AI coach through APP-001–003. It explores a friendly companion brand and clear account/access flows. Deployment was not required for this assignment.
 

@@ -74,3 +74,9 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}
 /* Megan’s supplied cursive wordmark replaces the display font in the header. */
 .VPNavBarTitle .logo{width:220px;height:68px!important;max-width:none;object-fit:contain;display:block}
 @media(max-width:600px){.VPNavBarTitle .logo{width:190px;height:64px!important}}
+
+/* Approved full-height sand fade: warmth under Megan, ivory by McNeal. */
+.VPNavBar{background:linear-gradient(90deg,#e5d6be 0px,#e5d6be 112px,#efe6d7 164px,#f7f4ec 230px)!important}
+.VPNavBarTitle .title:hover{opacity:.82}
+.VPNavBarTitle .title:focus-visible{outline:2px solid var(--vp-c-brand-1);outline-offset:3px;border-radius:2px}
+@media(max-width:600px){.VPNavBar{background:linear-gradient(90deg,#e5d6be 0px,#e5d6be 94px,#efe6d7 140px,#f7f4ec 200px)!important}}

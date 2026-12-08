@@ -137,7 +137,7 @@ A teacher-controlled path from a permitted transcript to reviewed learning mater
 
 [Open teacher desk ↗](https://lecture.megan373lab.xyz/) · [Code and current team record ↗](https://github.com/mtm5913/lecture-to-learning)
 
-**Current evidence:** Real local vector retrieval finds transcript passages by meaning; Groq drafts source-linked questions for teacher review. My earlier usability and correction tests shaped the workflow. I personally checked the vector workflow; the newest optional-topic patch is AI-checked and awaits my retry. Outside-group review remains pending.
+**Current evidence:** Real local vector retrieval finds transcript passages by meaning; Groq drafts source-linked questions for teacher review. My earlier usability and correction tests shaped the workflow. I personally checked the vector workflow and confirmed blank-topic preparation went through. Outside-group review remains pending.
 
 <details class="case-detail">
 <summary>Read the group article, source trace, contributions and checks</summary>
@@ -194,7 +194,7 @@ Earlier Daniel component fixes addressed [stale evidence after failed reload](ht
 
 The [original vector-release record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/VECTOR-RAG.md) links **33 Python unit checks** (provider cases mocked), **13 reader-state checks**, **59 local and 59 hosted baseline assertions**, **7 actual ONNX/storage checks** and **17 actual final hosted vector/provider checks**. Actual browser checks covered import → semantic preview → generation → inspection of all three encoding answers → approval → student view → evidence desk. Correction checks regenerated the encoding question with the v2 memory answer; consent, private-before-review and anonymous-denial checks passed. These were AI-executed checks, not new human participant sessions.
 
-The [optional-topic follow-up](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/OPTIONAL-TOPIC.md) passed **34 Python checks, 13 component checks and 12 actual hosted optional-topic assertions**, executed by AI. Real embeddings/Groq produced five guide points and five questions covering all six fixture passages; drafts stayed private. Long-lecture coverage remains bounded. These checks do not imply the older 17 vector/59 baseline checks were rerun for this follow-up. My personal retry of the optional-topic patch remains pending.
+The [optional-topic follow-up](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/OPTIONAL-TOPIC.md) passed **34 Python checks, 13 component checks and 12 actual hosted optional-topic assertions**, executed by AI. Real embeddings/Groq produced five guide points and five questions covering all six fixture passages; drafts stayed private. Long-lecture coverage remains bounded. These checks do not imply the older 17 vector/59 baseline checks were rerun for this follow-up. I personally retried blank-topic preparation and reported, “it went through without a question.” This completes the reported optional-topic retry; it does not claim I independently retested both formats or every generated item.
 
 **My contribution:** chose the lecture workflow and vector direction, supplied research notes, directed the AI-assisted transition, authorized the existing Groq service and provided the actual usability/correction observations. **Daniel:** library design, source/version filters, read-only evidence desk and component fixes. **AI:** new embedding/retrieval/generation implementation, deployment, automated checks and documentation. [Full contribution record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/COMBINED-CONTRIBUTIONS.md).
 
@@ -202,7 +202,7 @@ The [optional-topic follow-up](https://github.com/mtm5913/lecture-to-learning/bl
 
 ### Remaining limits and review status
 
-The **portfolio** peer walkthrough and retry are complete with AI assistance: [Career issue #6](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179). That review is separate from the new vector release. My reported vector walkthrough is complete. Only the newest optional-topic retry, outside-group review questioning an assumption and class presentation remain pending in the shared record.
+The **portfolio** peer walkthrough and retry are complete with AI assistance: [Career issue #6](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179). That review is separate from the new vector release. My reported vector walkthrough is complete. My blank-topic retry is also complete. Daniel’s own check, outside-group review questioning an assumption and class presentation remain unconfirmed in the shared record.
 
 No recording/speech-to-text, institutional sign-in/class roster, graph engine, independent entailment proof or production-scale retrieval benchmark is implemented. Public reader links are for permitted non-sensitive material; a browser capability cookie controls editing. Source attestation is not independent permission verification. Local vector similarity finds relevant text; it does not establish factual truth or support for every generated claim. Teacher review is required, and provider availability/wording can vary.
 

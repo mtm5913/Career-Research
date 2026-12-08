@@ -4,22 +4,15 @@ outline: [2, 2]
 ---
 <PageSections />
 
-<div class="simple-intro">
-<p class="page-label">MEGAN MCNEAL · PORTFOLIO</p>
-
-# Understanding people. Making evidence useful.
-
-I’m an **HCI bachelor’s student, graduating May 2028**, working toward **undergraduate UX research internships**. I’m interested in research, interaction design and how people use AI-enabled products. Available full time during summer.
-
-[Projects](#projects) · [Contact](#contact) · [Career Research](./overview.html)
-
-</div>
+<PortfolioIntro />
 
 ## Selected work {#projects}
 
 My coursework shows interviewing, qualitative analysis and turning observations into design opportunities. The two working apps below show my decisions, team contributions and disclosed AI assistance. Open a case study for its evidence, process and limits.
 
-## Spotify: interviewing and synthesis {#spotify}
+<p class="section-eyebrow">01 / SPOTIFY · INTERVIEWING + SYNTHESIS</p>
+
+## What makes Premium worth it? {#spotify}
 
 **My work:** Two semi-structured interviews and thematic annotations. **Status:** Coursework evidence; a proposed design response has not been implemented or tested.
 
@@ -90,7 +83,9 @@ The original coursework guide uses the word “surveys,” but the supplied tran
 
 </details>
 
-## Fieldlight: individual RAG app {#fieldlight}
+<p class="section-eyebrow">02 / INDIVIDUAL PROJECT</p>
+
+## Fieldlight {#fieldlight}
 
 A photography question-answering learning project with inspectable sources. **My work:** chose the audience, scope and experience priorities; supplied research notes and reviewed results. AI implemented code and ran the checks labeled AI-executed.
 
@@ -131,7 +126,9 @@ Broader relevance and source-support evaluation, permission review for Canon mat
 
 </details>
 
-## Lecture to Learning: shared content system {#lecture-to-learning}
+<p class="section-eyebrow">03 / TEAM PROJECT</p>
+
+## Lecture to Learning {#lecture-to-learning}
 
 A teacher-controlled path from a permitted transcript to reviewed learning materials and an inspectable library. **My work:** lecture workflow, earlier RAG research, teacher-approval requirements and direction of the AI-assisted build. Daniel contributed the library and evidence desk; AI assisted implementation, deployment and automated checks.
 

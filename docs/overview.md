@@ -129,6 +129,8 @@ The [Spotify activity](./portfolio.html#spotify) demonstrates interviews and qua
 
 **Selected A.** It matches the UX research reviewer’s task. App and code links remain visible, while expandable details keep the two-page site readable. These were lightweight written alternatives, not two built or peer-tested sites.
 
+**Visual direction — selected December 8:** Caregiver leads, with Sage supporting. I chose dusty blue, warm ivory and navy to feel approachable while keeping evidence clear. Serif headings, a personal wordmark and a small listening illustration add warmth; dark text, readable body type and section navigation support the reviewer’s task.
+
 ## Development actions {#next-actions}
 
 Original target dates are retained; Olive’s action scope was clarified December 7 to match APP-001–003. Outcomes are not assumed because the target dates have passed.

@@ -70,3 +70,7 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}
 .vp-doc .section-eyebrow+h2{border:0;padding-top:0;margin-top:0}
 
 .VPNavBarTitle .title{padding-right:12px}
+
+/* Megan’s supplied cursive wordmark replaces the display font in the header. */
+.VPNavBarTitle .logo{width:220px;height:68px!important;max-width:none;object-fit:contain;display:block}
+@media(max-width:600px){.VPNavBarTitle .logo{width:190px;height:64px!important}}

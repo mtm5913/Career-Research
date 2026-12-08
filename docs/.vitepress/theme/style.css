@@ -33,3 +33,7 @@
 @media(max-width:600px){.vp-doc .case-detail{padding:0 14px}.simple-intro h1{letter-spacing:-.025em}}
 
 .vp-doc [id]{scroll-margin-top:110px}
+
+.back-to-top{position:fixed;right:24px;bottom:24px;z-index:40;display:flex;align-items:center;gap:8px;border:1px solid var(--vp-c-brand-1);border-radius:24px;background:var(--vp-c-bg);color:var(--vp-c-brand-1);padding:10px 16px;font:600 14px/1.4 var(--vp-font-family-base);box-shadow:0 3px 12px #26392f18;cursor:pointer}
+.back-to-top:hover{background:var(--vp-c-bg-soft)}.back-to-top:focus-visible{outline:3px solid var(--vp-c-brand-1);outline-offset:4px}
+@media(max-width:600px){.back-to-top{right:16px;bottom:calc(16px + env(safe-area-inset-bottom));padding:10px 14px}}

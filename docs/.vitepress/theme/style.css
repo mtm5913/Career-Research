@@ -92,7 +92,7 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}
 .VPDocOutlineItem .outline-link{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.5}
 
 /* Personal portfolio: expressive entrance, quiet evidence. Research archive stays intact. */
-body:has(.dark-portfolio){--vp-c-bg:#0b0e10;--vp-c-bg-alt:#11171b;--vp-c-bg-soft:#182125;--vp-nav-bg-color:#0b0e10;--vp-c-text-1:#eee7d9;--vp-c-text-2:#b9c3c7;--vp-c-text-3:#a2afb5;--vp-c-brand-1:#a6d7df;--vp-c-brand-2:#c3e9ef;--vp-c-brand-3:#92bdc4;--vp-c-divider:#354146;--vp-c-border:#526168;--navy:#eee7d9;--ivory:#0b0e10;--dusty-blue:#a6d7df;background:#0b0e10}
+body:has(.dark-portfolio){--vp-c-bg:#0b0e10;--vp-c-bg-alt:#11171b;--vp-c-bg-soft:#182125;--vp-nav-bg-color:#0b0e10;--vp-c-text-1:#eee7d9;--vp-c-text-2:#b9c3c7;--vp-c-text-3:#a2afb5;--vp-c-brand-1:#a6d7df;--vp-c-brand-2:#c3e9ef;--vp-c-brand-3:#92bdc4;--vp-c-divider:#354146;--vp-c-border:#526168;--navy:#eee7d9;--ivory:#0b0e10;--dusty-blue:#a6d7df;--ripple-blue:#9bdee5;background:#0b0e10}
 body:has(.dark-portfolio) .VPNavBar,body:has(.dark-portfolio) .VPNavBar:has(.title:hover),body:has(.dark-portfolio) .VPNavBar .content-body{background:#0b0e10ed!important;backdrop-filter:blur(15px)}
 body:has(.dark-portfolio) .VPNavBarTitle .logo {
   filter: brightness(0) invert(.91) sepia(.13);
@@ -101,9 +101,9 @@ body:has(.dark-portfolio) .VPNavBarTitle .logo {
 @media (forced-colors: none) {
   body:has(.dark-portfolio) .VPNavBarTitle .logo {
     filter: none;
-    /* Color the original image silhouette while keeping the linked image and its alt text. */
+    /* Match the original signature silhouette to the surrounding text. */
     object-position: center 80px;
-    background: linear-gradient(100deg, #c084fa 5%, #6b9dff 30%, #4ad8d1 52%, #f3d9a0 76%, #ff9b73 96%);
+    background: var(--vp-c-text-1);
     mask: url('/images/megan-handwriting-header-v2.png') center / contain no-repeat;
   }
 }
@@ -153,8 +153,8 @@ body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible) .logo{
 .personal-notes aside p{font-family:Lora,serif;font-size:20px}
 .personal-notes small{font-size:12px;color:#b9c3c7}
 .click-ripples{position:fixed;inset:0;pointer-events:none;z-index:999;overflow:hidden}
-.click-ripples span{position:absolute;width:18px;height:18px;border:1px solid #9bdee5;border-radius:50%;box-shadow:0 0 0 5px #be9bd020,0 0 15px #8cdbde50;transform:translate(-50%,-50%);animation:click-water .8s ease-out forwards}
-@keyframes click-water{to{width:100px;height:100px;opacity:0;box-shadow:0 0 0 12px #be9bd000,0 0 18px #8cdbde00}}
+.click-ripples span{position:absolute;width:18px;height:18px;border:1px solid var(--ripple-blue, #9bdee5);border-radius:50%;box-shadow:0 0 0 5px #9bdee520,0 0 15px #9bdee550;transform:translate(-50%,-50%);animation:click-water .8s ease-out forwards}
+@keyframes click-water{to{width:100px;height:100px;opacity:0;box-shadow:0 0 0 12px #9bdee500,0 0 18px #9bdee500}}
 body:has(.dark-portfolio) .back-to-top{background:#18252a;color:#eee7d9;border-color:#607a82}
 body:has(.dark-portfolio) a:focus-visible,body:has(.dark-portfolio) summary:focus-visible,body:has(.dark-portfolio) button:focus-visible{outline:2px solid #9ddde7;outline-offset:5px}
 @media(max-width:767px){.dark-portfolio .portfolio-intro{min-height:660px;padding:22px 0 200px}.dark-portfolio .intro-copy{width:100%;max-width:none}.dark-portfolio .portfolio-intro h1{font-size:43px}.dark-portfolio .intro-art{inset:260px -150px -50px -30px;mask-image:linear-gradient(180deg,transparent,black 42%);opacity:.85}.dark-portfolio .research-preview{grid-template-columns:1fr;gap:16px;padding:20px}.dark-portfolio .research-preview>div{gap:12px}.personal-notes{grid-template-columns:1fr;gap:24px}.personal-notes aside{margin:0 8px}.dark-portfolio .vp-doc>div:after{display:none}.project-evidence-preview{padding:20px}}
@@ -169,10 +169,10 @@ body:has(.dark-portfolio) .VPLocalNav{background:#11171b;border-color:#354146;co
 .dark-portfolio .water-light{animation:water-breathe 4s ease-in-out 1 alternate}
 @media(max-width:767px){.dark-portfolio .intro-art{mask-image:linear-gradient(180deg,transparent,black 40%,black 90%,transparent)}.dark-portfolio .water-art-image{object-position:100% center}}
 
-/* A brief iridescent water ring beneath Megan’s own handwriting. */
+/* A brief blue water ring beneath Megan’s own handwriting. */
 body:has(.dark-portfolio) .VPNavBarTitle .title{position:relative;isolation:isolate}
 body:has(.dark-portfolio) .VPNavBarTitle .title::before,
-body:has(.dark-portfolio) .VPNavBarTitle .title::after{content:'';position:absolute;pointer-events:none;z-index:-1;left:45%;top:50%;width:64px;height:64px;border-radius:50%;background:conic-gradient(from 20deg,#68dbdf,#92b7f0,#c59edb,#edb58a,#f0d4a0,#6ed7cf,#68dbdf);mask:radial-gradient(circle,transparent 55%,#000 61%,#000 66%,transparent 73%);opacity:0;transform:translate(-50%,-50%) scale(.3);filter:blur(.6px)}
+body:has(.dark-portfolio) .VPNavBarTitle .title::after{content:'';position:absolute;pointer-events:none;z-index:-1;left:45%;top:50%;width:64px;height:64px;border-radius:50%;background:var(--ripple-blue);mask:radial-gradient(circle,transparent 55%,#000 61%,#000 66%,transparent 73%);opacity:0;transform:translate(-50%,-50%) scale(.3);filter:blur(.6px)}
 body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:signature-water 1.2s ease-out both}
 body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:signature-water 1.2s .16s ease-out both}
 @keyframes signature-water{0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(-8deg)}25%{opacity:.65}100%{opacity:0;transform:translate(-50%,-50%) scale(1.45) rotate(5deg)}}

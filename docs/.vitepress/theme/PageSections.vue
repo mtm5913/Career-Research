@@ -13,6 +13,8 @@ function reveal() {
  if (!id) return
  const target = document.getElementById(id)
  if (!target) return
+ const summary = target.nextElementSibling
+ if (summary instanceof HTMLDetailsElement && summary.classList.contains('case-summary')) summary.open = true
  let el: HTMLElement | null = target
  while (el) { if (el instanceof HTMLDetailsElement) el.open = true; el = el.parentElement }
  target.scrollIntoView()

@@ -374,15 +374,12 @@ body:has(.editorial-portfolio) :is(a, button, summary):focus-visible {
 
 @media (max-width: 960px) {
   .editorial-intro::after {
-    display: block;
-    position: relative;
-    inset: auto;
-    width: 100%;
-    height: clamp(96px, 16vw, 142px);
-    background-position: center;
-    mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent),
-      linear-gradient(to bottom, transparent, #000 14%, #000 80%, transparent);
-    opacity: .85;
+    inset: 0 0 0 auto;
+    width: min(68%, 520px);
+    background-position: right bottom;
+    mask-image: linear-gradient(to right, transparent, #000 38%, #000 78%, transparent),
+      linear-gradient(to bottom, transparent, #000 12%, #000 82%, transparent);
+    opacity: .46;
   }
 
   .editorial-projects {

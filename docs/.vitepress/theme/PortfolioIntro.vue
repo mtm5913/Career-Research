@@ -29,7 +29,7 @@ onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStu
   <section class="editorial-intro" aria-labelledby="portfolio-intro-title">
     <div class="editorial-intro-copy">
       <p class="page-label">UX Research · HCI · May 2028</p>
-      <h1 id="portfolio-intro-title">People first. <em>Understanding follows.</em></h1>
+      <h1 id="portfolio-intro-title">Curious about people.<br>Thoughtful about what comes next.</h1>
       <p>I’m Megan, an HCI student interested in UX research and making everyday experiences easier.</p>
       <p class="editorial-intro-facts">Bachelor’s student · Expected May 2028<br>Seeking undergraduate UX research internships<br>Available full time during summer</p>
     </div>
@@ -37,7 +37,7 @@ onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStu
 
   <section id="projects" class="editorial-projects" aria-label="Portfolio projects">
     <article v-for="project in projects" :key="project.id" :class="'cover-' + project.id">
-      <span class="editorial-project-image" aria-hidden="true"></span>
+      <img class="editorial-project-image" :src="withBase('/images/portfolio/' + project.id + '.jpg')" alt="" :loading="['diary', 'olive'].includes(project.id) ? 'lazy' : 'eager'" decoding="async">
       <div class="editorial-project-caption">
         <span class="editorial-project-category">{{ project.category }}</span>
         <h2 class="editorial-project-name">{{ project.name }}</h2>

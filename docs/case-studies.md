@@ -3,7 +3,7 @@ title: Case studies — Megan McNeal
 outline: [2, 2]
 pageClass: dark-portfolio
 ---
-<PageSections new-page-tabs />
+<PageSections />
 <PortfolioExperience />
 
 [← Back to projects](./portfolio.html#projects)

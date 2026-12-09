@@ -42,7 +42,7 @@ onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStu
         <span class="editorial-project-category">{{ project.category }}</span>
         <h2 class="editorial-project-name">{{ project.name }}</h2>
         <div class="editorial-project-links">
-          <a :href="project.project" :aria-label="'View project: ' + project.name">View project</a>
+          <a :href="project.project" :target="project.project.startsWith('https://') ? '_blank' : undefined" rel="noopener" :aria-label="'View project: ' + project.name">View project</a>
           <a :href="withBase(studiesPath + '#' + project.id)" :aria-label="'Read case study: ' + project.name">Read case study</a>
         </div>
       </div>

@@ -313,10 +313,17 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
 .cover-spotify { --card-accent: #bc83b5; }
 .cover-fieldlight { --card-accent: #6faac8; }
 
-.cover-fieldlight .editorial-project-image {
+.editorial-project-logo {
   object-fit: contain;
   padding: 10px;
+}
+
+.cover-fieldlight .editorial-project-logo {
   background: #10141b;
+}
+
+.cover-lecture-to-learning .editorial-project-logo {
+  background: #f0d8c9;
 }
 .cover-lecture-to-learning { --card-accent: #d47d68; }
 .cover-diary { --card-accent: #cca15a; }

@@ -325,6 +325,10 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
 .cover-lecture-to-learning .editorial-project-logo {
   background: #f0d8c9;
 }
+
+.cover-olive .editorial-project-logo {
+  background: #20271f;
+}
 .cover-lecture-to-learning { --card-accent: #d47d68; }
 .cover-diary { --card-accent: #cca15a; }
 .cover-olive { --card-accent: #a9af67; }

@@ -300,13 +300,6 @@ I chose the experience direction, supplied predictions, inspected browser behavi
 
 </details>
 
-## A little about me {#about}
-
-<div class="personal-notes">
-<div><p class="page-label">THE WAY I SEE THINGS</p><p>I love the puzzle of math, the possibilities of a library, and coming up with ideas to make products better.</p><p>I notice little things: a squirrel going about its day, someone smiling to themselves, the tiny bubbles from dish soap.</p></div>
-<aside aria-label="A few things that bring me joy"><span>currently collecting little joys</span><p>Good playlists. Deep talks.<br>Starry nights. Doodling.<br>The perfect gift for someone.</p><small>Logical, thoughtful, a little playful.</small></aside>
-</div>
-
 ## Let’s connect {#contact}
 
 [LinkedIn ↗](https://www.linkedin.com/in/meganmcneal/) · [GitHub ↗](https://github.com/mtm5913)

@@ -8,8 +8,6 @@ pageClass: dark-portfolio
 
 <PortfolioIntro />
 
-<div class="portfolio-right-current" aria-hidden="true"></div>
-
 <div id="projects"></div>
 
 <p class="section-eyebrow">01 / SPOTIFY · INTERVIEWING + SYNTHESIS</p>

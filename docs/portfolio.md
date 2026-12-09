@@ -1,14 +1,13 @@
 ---
 title: Megan McNeal — Portfolio
-outline: [2, 2]
-pageClass: dark-portfolio
+outline: false
+pageClass: dark-portfolio editorial-portfolio
 ---
 <PageSections />
 <PortfolioExperience />
 
 <PortfolioIntro />
 
-<div id="projects"></div>
 
 <p class="section-eyebrow">01 / SPOTIFY · INTERVIEWING + SYNTHESIS</p>
 

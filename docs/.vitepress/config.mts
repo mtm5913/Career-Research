@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
  title: 'Megan McNeal', description: 'UX research portfolio and employer-informed career research.',
  base: process.env.SITE_BASE || '/Career-Research/', cleanUrls: false, appearance: false,
- head: [['meta', { name:'theme-color', content:'#f7f4ec' }]],
+ head: [['meta', { name:'theme-color', content:'#0b0e10' }], ['link', { rel:'icon', type:'image/svg+xml', href:`${process.env.SITE_BASE || '/Career-Research/'}favicon-m.svg` }]],
  themeConfig: {
   siteTitle: false,
   logo: { src: '/images/megan-handwriting-header-v2.png', alt: 'Megan McNeal' },

@@ -280,7 +280,7 @@ Prototype one intention prompt, compare it with a version without the prompt, an
 
 Olive is a **local FastAPI App Studio project** completed with an AI coach through APP-001–003. It explores a friendly companion brand and clear account/access flows. Deployment was not required for this assignment.
 
-[App repository ↗](https://github.com/mtm5913/my-app-studio) · [Agreed specifications and lesson evidence ↗](https://github.com/mtm5913/my-app-studio/blob/main/SPEC.md) · [My learning record ↗](https://github.com/mtm5913/my-app-studio/blob/main/LEARNING.md)
+[Open Olive ↗](https://olive.megan373lab.xyz/) · [App repository ↗](https://github.com/mtm5913/my-app-studio) · [Agreed specifications and lesson evidence ↗](https://github.com/mtm5913/my-app-studio/blob/main/SPEC.md) · [My learning record ↗](https://github.com/mtm5913/my-app-studio/blob/main/LEARNING.md)
 
 ### What I built with AI assistance
 

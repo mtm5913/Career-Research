@@ -8,7 +8,7 @@ const projects = [
   { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app', cover: 'fieldlight-logo.png', project: 'https://fieldlight.megan373lab.xyz/' },
   { id: 'lecture-to-learning', name: 'Lecture to Learning', category: 'Educational content system', cover: 'lecture-to-learning-logo.png', project: 'https://lecture.megan373lab.xyz/' },
   { id: 'diary', name: 'Diary study', category: 'Research to design opportunities', cover: 'diary-illustration-close.png', project: withBase('/research-projects.html#diary') },
-  { id: 'olive', name: 'Olive', category: 'AI-assisted app development', cover: 'olive-icon.png', project: 'https://github.com/mtm5913/my-app-studio' },
+  { id: 'olive', name: 'Olive', category: 'AI-assisted app development', cover: 'olive-icon.png', project: 'https://olive.megan373lab.xyz/' },
 ]
 
 function redirectLegacyCaseStudy() {

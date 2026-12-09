@@ -80,4 +80,6 @@ I built a local companion app prototype with an AI coach. I chose its look and d
 
 I checked two things in the browser: after logging out, revisiting the member area sent me back to sign-in, and trying to open the admin page as a regular member showed an access-denied message.
 
+[Open Olive ↗](https://olive.megan373lab.xyz/)
+
 </details>

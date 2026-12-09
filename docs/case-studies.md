@@ -20,17 +20,17 @@ I interviewed two listeners and annotated their responses to explore what makes 
 
 ## Fieldlight — Photography RAG app {#fieldlight}
 
-I shaped a photography Q&A tool that shows the sources behind its answers. I chose the audience and research scope, reviewed the results, and flagged that the source labels made it hard to tell which passages actually supported an answer. AI assisted with implementation.
+I shaped a photography Q&A tool that shows the sources behind its answers. I chose the audience and research scope and reviewed the answers against their sources.
 
-The update distinguishes cited evidence from other retrieved passages and declines questions the sources don’t support. A focused peer follow-up checked both behaviors.
+**What I found and changed.** I spotted an irrelevant passage and confusing labels. The AI-assisted fix separated passages that supported the answer from other results. Daniel and AI checked the updated labels in a follow-up walkthrough.
 
 [Open Fieldlight ↗](https://fieldlight.megan373lab.xyz/) · [Full write-up and checks →](./case-study-notes.html#fieldlight-notes)
 
 ## Lecture to Learning — From transcript to study questions {#lecture-to-learning}
 
-I defined the editing and approval workflow for a team prototype that drafts study questions from lecture transcripts. Daniel contributed the library and evidence desk, and AI assisted with implementation.
+I defined the editing and approval workflow for a team prototype that drafts study questions from transcripts. Daniel contributed the library and evidence desk, and AI assisted with implementation.
 
-I checked that the app could find relevant passages by meaning and confirmed it could prepare materials without a topic. The prototype still needs feedback from practicing teachers.
+**What I found and retested.** I deliberately changed a definition to see if its answer would update. The question disappeared. I clarified how corrections should work and confirmed the fix on a retry. I also found that leaving the topic blank blocked preparation, requested a change, and confirmed it worked.
 
 [Open the prototype ↗](https://lecture.megan373lab.xyz/) · [Full write-up and team contributions →](./case-study-notes.html#lecture-to-learning-notes)
 

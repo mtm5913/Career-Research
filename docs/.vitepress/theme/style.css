@@ -250,12 +250,12 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
   content: "";
   position: absolute;
   z-index: -1;
-  inset: -20px 0 0 auto;
-  width: min(76%, 990px);
+  inset: 18px 0 -24px auto;
+  width: min(58%, 820px);
   pointer-events: none;
-  background: url('/images/portfolio/intro-lines.png') right center / 100% auto no-repeat;
-  mask-image: linear-gradient(to right, transparent, #000 32%),
-    linear-gradient(to bottom, transparent, #000 17%, #000 84%, transparent);
+  background: url('/images/portfolio/intro-lines.png') center / 100% 100% no-repeat;
+  mask-image: linear-gradient(to right, transparent, #000 30%, #000 81%, transparent),
+    linear-gradient(to bottom, transparent, #000 12%, #000 82%, transparent);
   mask-composite: intersect;
 }
 
@@ -372,8 +372,9 @@ body:has(.editorial-portfolio) :is(a, button, summary):focus-visible {
 
 @media (max-width: 960px) {
   .editorial-intro::after {
-    inset-block-start: 0;
+    inset-block: 0;
     background-position: right bottom;
+    background-size: 100% auto;
     opacity: .48;
   }
 

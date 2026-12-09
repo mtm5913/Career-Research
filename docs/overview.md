@@ -25,9 +25,9 @@ I compared three original employer postings to decide what direction fits my int
 
 | Role family / employer | Work and AI use | My current evidence and main gap |
 |---|---|---|
-| UX research using AI — **Deltek** | Conduct studies, synthesize findings and maintain research knowledge; AI supports synthesis and discovery | [Spotify interviews ↗](./portfolio.html#spotify). Need a completed second research method. |
-| Forward deployed engineering — **Provectus** | Discover customer workflows; build, evaluate and deploy LLM/retrieval solutions | [Olive App Studio ↗](./portfolio.html#olive): AI-coached specifications, branding, accounts and permission checks. Need independent programming and delivery skills. |
-| AI product engineering — **Anthropic** | Turn user needs into full-stack product features and improve computer-use agent reliability | [Diary-study opportunities ↗](./portfolio.html#diary). Need implementation and validation with users. |
+| UX research using AI — **Deltek** | Conduct studies, synthesize findings and maintain research knowledge; AI supports synthesis and discovery | [Spotify interviews ↗](./case-studies.html#spotify). Need a completed second research method. |
+| Forward deployed engineering — **Provectus** | Discover customer workflows; build, evaluate and deploy LLM/retrieval solutions | [Olive App Studio ↗](./case-studies.html#olive): AI-coached specifications, branding, accounts and permission checks. Need independent programming and delivery skills. |
+| AI product engineering — **Anthropic** | Turn user needs into full-stack product features and improve computer-use agent reliability | [Diary-study opportunities ↗](./case-studies.html#diary). Need implementation and validation with users. |
 
 **UX research versus AI product engineering:** Both connect user needs to changes. Research emphasizes study design and reliable interpretation; product engineering adds implementation and production ownership. UX research best matches my current interests and evidence. FDE is the required engineering reference and adds a customer-delivery comparison.
 
@@ -66,7 +66,7 @@ Deltek is a UX research alternative using AI; it is not reclassified as retrieva
 
 [Deltek — Required Qualifications](https://careers.deltek.com/job/23930597/ux-research-intern-onsite/#:~:text=Coursework%20or%20project%20experience%20in%20at%20least%20two%20UX%20research%20methods) · Wording rechecked November 17, 2026. If the highlighted link is unsupported, find **Required Qualifications** on the posting.
 
-The [Spotify activity](./portfolio.html#spotify) demonstrates interviews and qualitative synthesis. Two interviews are two sessions using one collection method; annotations do not establish a second collection method. An Olive usability study remains planned and will only add completed-study evidence after actual observations, a design change, and a retest are recorded.
+The [Spotify activity](./case-studies.html#spotify) demonstrates interviews and qualitative synthesis. Two interviews are two sessions using one collection method; annotations do not establish a second collection method. An Olive usability study remains planned and will only add completed-study evidence after actual observations, a design change, and a retest are recorded.
 
 
 </details>

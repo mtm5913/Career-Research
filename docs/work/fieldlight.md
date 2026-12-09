@@ -7,4 +7,4 @@ head:
       content: noindex
 ---
 
-<LegacyRedirect to="/portfolio.html#fieldlight" />
+<LegacyRedirect to="/case-studies.html#fieldlight" />

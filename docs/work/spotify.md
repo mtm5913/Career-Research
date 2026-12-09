@@ -7,4 +7,4 @@ head:
       content: noindex
 ---
 
-<LegacyRedirect to="/portfolio.html#spotify" />
+<LegacyRedirect to="/case-studies.html#spotify" />

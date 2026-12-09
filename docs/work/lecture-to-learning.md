@@ -7,4 +7,4 @@ head:
       content: noindex
 ---
 
-<LegacyRedirect to="/portfolio.html#lecture-to-learning" />
+<LegacyRedirect to="/case-studies.html#lecture-to-learning" />

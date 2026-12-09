@@ -1,11 +1,28 @@
 <script setup lang="ts">
+import { onMounted, onUnmounted } from 'vue'
+import { withBase } from 'vitepress'
+
+const studiesPath = '/case-studies.html'
 const projects = [
-  { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis' },
-  { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app' },
-  { id: 'lecture-to-learning', name: 'Lecture to Learning', category: 'Educational content system' },
-  { id: 'diary', name: 'Diary study', category: 'Research to design opportunities' },
-  { id: 'olive', name: 'Olive', category: 'AI-assisted app development' },
+  { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis', project: withBase(studiesPath + '#spotify-evidence') },
+  { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app', project: 'https://fieldlight.megan373lab.xyz/' },
+  { id: 'lecture-to-learning', name: 'Lecture to Learning', category: 'Educational content system', project: 'https://lecture.megan373lab.xyz/' },
+  { id: 'diary', name: 'Diary study', category: 'Research to design opportunities', project: withBase(studiesPath + '#diary-opportunities') },
+  { id: 'olive', name: 'Olive', category: 'AI-assisted app development', project: 'https://github.com/mtm5913/my-app-studio' },
 ]
+
+function redirectLegacyCaseStudy() {
+  const { hash } = window.location
+  if (projects.some((project) => hash === '#' + project.id)) {
+    window.location.replace(withBase(studiesPath + hash))
+  }
+}
+
+onMounted(() => {
+  redirectLegacyCaseStudy()
+  window.addEventListener('hashchange', redirectLegacyCaseStudy)
+})
+onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStudy))
 </script>
 
 <template>
@@ -18,14 +35,17 @@ const projects = [
     </div>
   </section>
 
-  <nav id="projects" class="editorial-projects" aria-label="Portfolio projects">
-    <a v-for="project in projects" :key="project.id" :class="'cover-' + project.id" :href="'#' + project.id">
+  <section id="projects" class="editorial-projects" aria-label="Portfolio projects">
+    <article v-for="project in projects" :key="project.id" :class="'cover-' + project.id">
       <span class="editorial-project-image" aria-hidden="true"></span>
-      <span class="editorial-project-caption">
+      <div class="editorial-project-caption">
         <span class="editorial-project-category">{{ project.category }}</span>
-        <span class="editorial-project-name">{{ project.name }}</span>
-        <span class="editorial-project-arrow" aria-hidden="true">→</span>
-      </span>
-    </a>
-  </nav>
+        <h2 class="editorial-project-name">{{ project.name }}</h2>
+        <div class="editorial-project-links">
+          <a :href="project.project" :aria-label="'View project: ' + project.name">View project</a>
+          <a :href="withBase(studiesPath + '#' + project.id)" :aria-label="'Read case study: ' + project.name">Read case study</a>
+        </div>
+      </div>
+    </article>
+  </section>
 </template>

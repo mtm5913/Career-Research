@@ -4,7 +4,7 @@ import { withBase } from 'vitepress'
 
 const studiesPath = '/case-studies.html'
 const projects = [
-  { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis', project: withBase('/case-study-notes.html#spotify-evidence') },
+  { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis', cover: 'spotify-illustration.png', project: withBase('/case-study-notes.html#spotify-evidence') },
   { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app', cover: 'fieldlight-logo.png', project: 'https://fieldlight.megan373lab.xyz/' },
   { id: 'lecture-to-learning', name: 'Lecture to Learning', category: 'Educational content system', cover: 'lecture-to-learning-logo.png', project: 'https://lecture.megan373lab.xyz/' },
   { id: 'diary', name: 'Diary study', category: 'Research to design opportunities', project: withBase('/case-study-notes.html#diary-opportunities') },

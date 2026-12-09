@@ -318,6 +318,10 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
   padding: 10px;
 }
 
+.cover-spotify .editorial-project-logo {
+  background: #211a28;
+}
+
 .cover-fieldlight .editorial-project-logo {
   background: #10141b;
 }

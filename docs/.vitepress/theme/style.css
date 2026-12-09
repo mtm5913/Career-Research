@@ -253,7 +253,7 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
   inset: 18px 0 -24px auto;
   width: min(58%, 820px);
   pointer-events: none;
-  background: url('/images/portfolio/intro-lines.png') center / 100% 100% no-repeat;
+  background: url('/images/portfolio/intro-lines-wide.png') right center / contain no-repeat;
   mask-image: linear-gradient(to right, transparent, #000 30%, #000 81%, transparent),
     linear-gradient(to bottom, transparent, #000 12%, #000 82%, transparent);
   mask-composite: intersect;

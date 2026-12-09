@@ -1,8 +1,10 @@
 ---
 title: Megan McNeal — Portfolio
 outline: [2, 2]
+pageClass: dark-portfolio
 ---
 <PageSections />
+<PortfolioExperience />
 
 <PortfolioIntro />
 
@@ -16,7 +18,11 @@ My coursework shows interviewing, qualitative analysis and turning observations 
 
 **My work:** Two semi-structured interviews and thematic annotations. **Status:** Coursework evidence; a proposed design response has not been implemented or tested.
 
-> “It was the price.” → **Price concern** → price was this participant’s stated barrier → explore and test clearer plan-value information.
+<div class="research-preview" aria-label="Interview evidence trace">
+ <div><span>01 / Interview excerpt</span><blockquote>“It was the price.”</blockquote><small>P1 · Free listener</small></div>
+ <div><span>02 / My annotation</span><strong>Price concern</strong><small>The label attached to the response</small></div>
+ <div><span>03 / Bounded finding</span><strong>Price was this participant’s stated barrier.</strong><small>One participant, not all listeners</small></div>
+</div>
 
 This bounded trace is why I feature research first. It maps to Deltek’s study-documentation and synthesis responsibilities.
 
@@ -88,6 +94,13 @@ The original coursework guide uses the word “surveys,” but the supplied tran
 ## RAG app — Fieldlight {#fieldlight}
 
 A photography question-answering learning project with inspectable sources. **My work:** chose the audience, scope and experience priorities; supplied research notes and reviewed results. AI implemented code and ran the checks labeled AI-executed.
+
+<div class="project-evidence-preview" aria-label="Fieldlight evidence design">
+ <p class="preview-label">The interaction · question → passage → evidence</p>
+ <p class="preview-question">What starting settings could I try for a starry sky with a tripod?</p>
+ <div class="evidence-states"><span>Cited supporting passages</span><span>Other retrieved candidates</span></div>
+ <p>My priority: make the difference visible.</p>
+</div>
 
 [Open Fieldlight ↗](https://fieldlight.megan373lab.xyz/) · [Code ↗](https://github.com/mtm5913/RAG-Research) · [Technical record and checks ↗](https://mtm5913.github.io/RAG-Research/overview.html#improve-2026-12-06)
 
@@ -289,10 +302,21 @@ I chose the experience direction, supplied predictions, inspected browser behavi
 
 </details>
 
-## Contact {#contact}
+## A little about me {#about}
+
+<div class="personal-notes">
+<div><p class="page-label">THE WAY I SEE THINGS</p><p>I love the puzzle of math, the possibilities of a library, and coming up with ideas to make products better.</p><p>I notice little things: a squirrel going about its day, someone smiling to themselves, the tiny bubbles from dish soap.</p></div>
+<aside aria-label="A few things that bring me joy"><span>currently collecting little joys</span><p>Good playlists. Deep talks.<br>Starry nights. Doodling.<br>The perfect gift for someone.</p><small>Logical, thoughtful, a little playful.</small></aside>
+</div>
+
+## Let’s connect {#contact}
 
 [LinkedIn ↗](https://www.linkedin.com/in/meganmcneal/) · [GitHub ↗](https://github.com/mtm5913)
 
 LinkedIn is my professional contact route and may require sign-in. 
 
-[Career Research →](./overview.html) explains the employer evidence, target reader, design alternatives and dated review record behind this portfolio. Personal reflections and raw participant records remain private.
+<details class="case-detail"><summary>Course research and review record</summary>
+
+[Career research and dated reviews →](./overview.html)
+
+</details>

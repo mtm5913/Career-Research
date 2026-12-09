@@ -20,7 +20,6 @@ const projects = [
     </div>
     <div class="editorial-hero">
       <img class="editorial-hero-water" :src="withBase('/images/dark-water-hero.png')" alt="" width="1536" height="1024" fetchpriority="high">
-      <img class="editorial-hero-wordmark" :src="withBase('/images/ux-marks-the-spot-ivory.png')" alt="UX marks the spot" width="1500" height="1080">
     </div>
   </section>
 

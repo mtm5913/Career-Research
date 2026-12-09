@@ -288,12 +288,6 @@ body:has(.editorial-portfolio) .VPNavBarTitle .logo {
   opacity: .7;
 }
 
-.editorial-hero-wordmark {
-  position: relative;
-  width: min(57%, 385px);
-  height: auto;
-}
-
 .editorial-projects {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));

@@ -4,7 +4,7 @@ outline: false
 footer: false
 pageClass: dark-portfolio editorial-portfolio
 ---
-<PageSections />
+<PageSections new-page-tabs />
 <PortfolioExperience />
 
 <PortfolioIntro />

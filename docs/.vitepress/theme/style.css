@@ -244,6 +244,7 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
   position: relative;
   isolation: isolate;
   margin-bottom: 24px;
+  background: var(--vp-c-bg);
 }
 
 .editorial-intro::after {
@@ -254,6 +255,7 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
   width: min(58%, 820px);
   pointer-events: none;
   background: url('/images/portfolio/intro-lines-wide.png') right center / contain no-repeat;
+  mix-blend-mode: lighten;
   mask-image: linear-gradient(to right, transparent, #000 30%, #000 81%, transparent),
     linear-gradient(to bottom, transparent, #000 12%, #000 82%, transparent);
   mask-composite: intersect;
@@ -372,10 +374,15 @@ body:has(.editorial-portfolio) :is(a, button, summary):focus-visible {
 
 @media (max-width: 960px) {
   .editorial-intro::after {
-    inset-block: 0;
-    background-position: right bottom;
-    background-size: 100% auto;
-    opacity: .48;
+    display: block;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(96px, 16vw, 142px);
+    background-position: center;
+    mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent),
+      linear-gradient(to bottom, transparent, #000 14%, #000 80%, transparent);
+    opacity: .85;
   }
 
   .editorial-projects {
@@ -393,11 +400,6 @@ body:has(.editorial-portfolio) :is(a, button, summary):focus-visible {
 }
 
 @media (max-width: 480px) {
-  .editorial-intro::after {
-    width: 100%;
-    opacity: .36;
-  }
-
   .editorial-projects {
     grid-template-columns: 1fr;
   }

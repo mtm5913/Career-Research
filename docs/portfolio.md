@@ -1,6 +1,7 @@
 ---
 title: Megan McNeal — Portfolio
 outline: false
+footer: false
 pageClass: dark-portfolio editorial-portfolio
 ---
 <PageSections />
@@ -8,6 +9,7 @@ pageClass: dark-portfolio editorial-portfolio
 
 <PortfolioIntro />
 
-## Let’s connect {#contact}
-
-[LinkedIn ↗](https://www.linkedin.com/in/meganmcneal/) · [GitHub ↗](https://github.com/mtm5913)
+<nav id="contact" class="editorial-contact" aria-label="Contact">
+  <a href="https://www.linkedin.com/in/meganmcneal/">LinkedIn <span aria-hidden="true">↗</span></a>
+  <a href="https://github.com/mtm5913">GitHub <span aria-hidden="true">↗</span></a>
+</nav>

@@ -5,7 +5,7 @@ import { withBase } from 'vitepress'
 const studiesPath = '/case-studies.html'
 const projects = [
   { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis', project: withBase('/case-study-notes.html#spotify-evidence') },
-  { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app', project: 'https://fieldlight.megan373lab.xyz/' },
+  { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app', cover: 'fieldlight-logo.png', project: 'https://fieldlight.megan373lab.xyz/' },
   { id: 'lecture-to-learning', name: 'Lecture to Learning', category: 'Educational content system', project: 'https://lecture.megan373lab.xyz/' },
   { id: 'diary', name: 'Diary study', category: 'Research to design opportunities', project: withBase('/case-study-notes.html#diary-opportunities') },
   { id: 'olive', name: 'Olive', category: 'AI-assisted app development', project: 'https://github.com/mtm5913/my-app-studio' },
@@ -37,7 +37,7 @@ onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStu
 
   <section id="projects" class="editorial-projects" aria-label="Portfolio projects">
     <article v-for="project in projects" :key="project.id" :class="'cover-' + project.id">
-      <img class="editorial-project-image" :src="withBase('/images/portfolio/' + project.id + '.jpg')" alt="" :loading="['diary', 'olive'].includes(project.id) ? 'lazy' : 'eager'" decoding="async">
+      <img class="editorial-project-image" :src="withBase('/images/portfolio/' + (project.cover ?? project.id + '.jpg'))" alt="" :loading="['diary', 'olive'].includes(project.id) ? 'lazy' : 'eager'" decoding="async">
       <div class="editorial-project-caption">
         <span class="editorial-project-category">{{ project.category }}</span>
         <h2 class="editorial-project-name">{{ project.name }}</h2>

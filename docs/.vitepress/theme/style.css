@@ -156,3 +156,12 @@ body:has(.dark-portfolio) .VPLocalNav{background:#11171b;border-color:#354146;co
 .dark-portfolio .intro-art{mask-image:linear-gradient(90deg,transparent,black 35%),linear-gradient(180deg,transparent,black 9%,black 90%,transparent);mask-composite:intersect}
 .dark-portfolio .water-light{animation:water-breathe 4s ease-in-out 1 alternate}
 @media(max-width:767px){.dark-portfolio .intro-art{mask-image:linear-gradient(180deg,transparent,black 40%,black 90%,transparent)}.dark-portfolio .water-art-image{object-position:100% center}}
+
+/* A brief iridescent water ring beneath Megan’s own handwriting. */
+body:has(.dark-portfolio) .VPNavBarTitle .title{position:relative;isolation:isolate}
+body:has(.dark-portfolio) .VPNavBarTitle .title::before,
+body:has(.dark-portfolio) .VPNavBarTitle .title::after{content:'';position:absolute;pointer-events:none;z-index:-1;left:45%;top:50%;width:175px;height:49px;border-radius:50%;background:conic-gradient(from 20deg,#68dbdf,#92b7f0,#c59edb,#edb58a,#f0d4a0,#6ed7cf,#68dbdf);mask:radial-gradient(ellipse,transparent 55%,#000 61%,#000 66%,transparent 73%);opacity:0;transform:translate(-50%,-50%) scale(.3);filter:blur(.6px)}
+body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:signature-water 1.2s ease-out both}
+body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:signature-water 1.2s .16s ease-out both}
+@keyframes signature-water{0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(-8deg)}25%{opacity:.65}100%{opacity:0;transform:translate(-50%,-50%) scale(1.45) rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:none;opacity:.45;transform:translate(-50%,-50%) scale(1)}body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:none}}

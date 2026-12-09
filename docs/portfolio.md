@@ -8,9 +8,7 @@ pageClass: dark-portfolio
 
 <PortfolioIntro />
 
-## Selected work {#projects}
-
-My coursework shows interviewing, qualitative analysis and turning observations into design opportunities. The two working apps below show my decisions, team contributions and disclosed AI assistance. Open a case study for its evidence, process and limits.
+<div id="projects"></div>
 
 <p class="section-eyebrow">01 / SPOTIFY · INTERVIEWING + SYNTHESIS</p>
 

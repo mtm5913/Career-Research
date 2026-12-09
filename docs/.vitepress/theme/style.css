@@ -330,6 +330,10 @@ body:has(.editorial-portfolio) .VPNavBar .content-body {
   background: #f0d8c9;
 }
 
+.cover-diary .editorial-project-logo {
+  background: #211910;
+}
+
 .cover-olive .editorial-project-logo {
   background: #20271f;
 }

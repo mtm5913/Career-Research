@@ -411,10 +411,21 @@ body:has(.editorial-portfolio) :is(a, button, summary):focus-visible {
   border-top: 1px solid var(--vp-c-divider);
 }
 
-.editorial-contact a {
+.vp-doc .editorial-contact a {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
   min-height: 44px;
   white-space: nowrap;
+  text-decoration: none;
+}
+
+.editorial-contact .contact-link-label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  text-decoration-skip-ink: none;
+}
+
+.editorial-contact a:hover .contact-link-label {
+  text-decoration-thickness: 2px;
 }

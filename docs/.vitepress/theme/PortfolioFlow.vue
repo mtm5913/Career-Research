@@ -19,7 +19,8 @@ function measure(){
  let d=`M ${points[0].x+offset} ${points[0].y}`
  for(let i=1;i<points.length;i++){
  const a=points[i-1],b=points[i],turn=Math.max(a.y,b.y-110)
- d+=` L ${a.x+offset} ${turn} C ${a.x+offset} ${b.y-10}, ${b.x+offset} ${b.y-100}, ${b.x+offset} ${b.y}`
+ const sway=a.x>500?-65:65
+ d+=` C ${a.x+offset+sway} ${a.y+(turn-a.y)*.3}, ${a.x+offset-sway} ${a.y+(turn-a.y)*.7}, ${a.x+offset} ${turn} C ${a.x+offset} ${b.y-10}, ${b.x+offset} ${b.y-100}, ${b.x+offset} ${b.y}`
  }
  return d
  }
@@ -40,7 +41,7 @@ onUnmounted(()=>{observer?.disconnect();window.removeEventListener('resize',sche
   <filter id="flow-refraction" x="-30%" y="-10%" width="160%" height="120%"><feTurbulence baseFrequency=".015 .025" numOctaves="2" seed="12" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="24"/></filter>
  </defs>
  <path :d="route" stroke="url(#flow-spectrum)" stroke-width="32" opacity=".16" filter="url(#flow-soft)"/>
- <path :d="route" stroke="url(#flow-water-texture)" stroke-width="76" opacity=".75" filter="url(#flow-refraction)"/>
+ <path :d="route" stroke="url(#flow-water-texture)" stroke-width="50" opacity=".42" filter="url(#flow-refraction)"/>
  <path :d="route" stroke="url(#flow-spectrum)" stroke-width="1.5" opacity=".55" filter="url(#flow-refraction)"/>
  <path v-for="(d,i) in threads" :key="i" :d="d" stroke="url(#flow-spectrum)" :stroke-width="i%5===0?.7:.35" :opacity="i%5===0?.4:.22"/>
 </svg>

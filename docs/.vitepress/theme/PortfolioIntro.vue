@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { withBase } from 'vitepress'
-
 const projects = [
   { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis' },
   { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app' },
@@ -17,9 +15,6 @@ const projects = [
       <h1 id="portfolio-intro-title">People first. <em>Understanding follows.</em></h1>
       <p>I’m Megan, an HCI student interested in UX research and making everyday experiences easier.</p>
       <p class="editorial-intro-facts">Bachelor’s student · Expected May 2028<br>Seeking undergraduate UX research internships<br>Available full time during summer</p>
-    </div>
-    <div class="editorial-hero">
-      <img class="editorial-hero-water" :src="withBase('/images/dark-water-hero.png')" alt="" width="1536" height="1024" fetchpriority="high">
     </div>
   </section>
 

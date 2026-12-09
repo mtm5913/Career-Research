@@ -15,9 +15,15 @@ pageClass: dark-portfolio
 <details class="case-detail case-summary">
 <summary>Read case study</summary>
 
-I interviewed two Spotify listeners and looked for patterns in their answers.
+<p id="spotify-evidence">I interviewed two listeners, one on Free and one on Premium, and annotated their answers to understand what made the paid plan feel worth it.</p>
 
-<p id="spotify-evidence">The Free listener said price kept them from upgrading. The Premium listener valued listening without interruptions. The interviews gave us ideas for making the plans easier to compare. We didn’t test those ideas.</p>
+| Topic | Free listener | Premium listener |
+|---|---|---|
+| Price | Cost kept them from upgrading | Convenience made it worth paying for |
+| Ads | Could live with them | Avoiding ads was a reason to pay |
+| Control | Limited skips were frustrating | Valued choosing what to play |
+
+The contrast gave us ideas for making the plans easier to compare. We didn’t test those ideas.
 
 </details>
 
@@ -26,9 +32,11 @@ I interviewed two Spotify listeners and looked for patterns in their answers.
 <details class="case-detail case-summary">
 <summary>Read case study</summary>
 
-I helped shape a tool that answers photography questions and shows its sources. While checking an answer, I found an unrelated passage and realized the labels made it hard to tell which sources supported the advice.
+I helped shape a photography Q&A tool that shows where its advice comes from. I chose the photography topics and compared the tool’s answers with their sources.
 
-With AI assistance, we changed the labels to separate supporting sources from other results. Daniel joined the follow-up check while AI operated the browser.
+**What I found.** One result was unrelated to the question, and the labels made it hard to tell which sources actually supported the advice.
+
+**What changed.** With AI assistance, we separated supporting sources from other results. Daniel joined a follow-up check while AI operated the browser.
 
 </details>
 
@@ -37,9 +45,12 @@ With AI assistance, we changed the labels to separate supporting sources from ot
 <details class="case-detail case-summary">
 <summary>Read case study</summary>
 
-I designed how an editor reviews and approves study questions drafted from a lecture transcript. While testing a correction, I deliberately changed a definition and the question disappeared. I explained what should happen and confirmed the fix myself.
+Our team built a prototype that drafts study questions from a lecture transcript for an editor to review. I shaped how editors correct the transcript and review the questions.
 
-I also found that the app stopped when I left the topic blank. I asked for the topic to be optional and checked that it worked after the change.
+| What I found | What I verified after the fix |
+|---|---|
+| I deliberately edited a definition. The related question disappeared. | I explained what should happen and confirmed on a retry that the question updated. |
+| Leaving the topic blank blocked preparation. | I asked for the topic to be optional and confirmed that preparation went through without one. |
 
 </details>
 
@@ -48,7 +59,15 @@ I also found that the app stopped when I left the topic blank. I asked for the t
 <details class="case-detail case-summary">
 <summary>Read case study</summary>
 
-<p id="diary-opportunities">Our group looked at diaries from four people about their social media habits. I turned the findings into eight ideas, including a reminder to decide why you’re opening an app, a timer to show how long you’ve been on it, and more control over notifications. We haven’t built or tested the ideas.</p>
+<p id="diary-opportunities">Our group analyzed diaries from four people about their social media habits. I turned the findings into eight design ideas.</p>
+
+| Pattern we noticed | What I proposed |
+|---|---|
+| Opening an app out of habit | Ask what you want to do before you start |
+| Losing track of time | Show how long you’ve been in the app |
+| Checking again after notifications | Give people more control over when alerts arrive |
+
+The ideas came from our group’s findings and haven’t been built or tested.
 
 </details>
 
@@ -57,8 +76,8 @@ I also found that the app stopped when I left the topic blank. I asked for the t
 <details class="case-detail case-summary">
 <summary>Read case study</summary>
 
-I used an AI coach to build a companion app prototype. I chose its look, how people sign up and log in, and which pages members and admins could access.
+I built a local companion app prototype with an AI coach. I chose its look and decided how sign-up, login, and account permissions should work.
 
-I tested that logging out sent me back to sign-in and that a regular member couldn’t open the admin page.
+I checked two things in the browser: after logging out, revisiting the member area sent me back to sign-in, and trying to open the admin page as a regular member showed an access-denied message.
 
 </details>

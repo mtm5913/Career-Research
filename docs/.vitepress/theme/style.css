@@ -94,7 +94,19 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}
 /* Personal portfolio: expressive entrance, quiet evidence. Research archive stays intact. */
 body:has(.dark-portfolio){--vp-c-bg:#0b0e10;--vp-c-bg-alt:#11171b;--vp-c-bg-soft:#182125;--vp-nav-bg-color:#0b0e10;--vp-c-text-1:#eee7d9;--vp-c-text-2:#b9c3c7;--vp-c-text-3:#a2afb5;--vp-c-brand-1:#a6d7df;--vp-c-brand-2:#c3e9ef;--vp-c-brand-3:#92bdc4;--vp-c-divider:#354146;--vp-c-border:#526168;--navy:#eee7d9;--ivory:#0b0e10;--dusty-blue:#a6d7df;background:#0b0e10}
 body:has(.dark-portfolio) .VPNavBar,body:has(.dark-portfolio) .VPNavBar:has(.title:hover),body:has(.dark-portfolio) .VPNavBar .content-body{background:#0b0e10ed!important;backdrop-filter:blur(15px)}
-body:has(.dark-portfolio) .VPNavBarTitle .logo{filter:brightness(0) invert(.91) sepia(.13)}
+body:has(.dark-portfolio) .VPNavBarTitle .logo {
+  filter: brightness(0) invert(.91) sepia(.13);
+}
+
+@media (forced-colors: none) {
+  body:has(.dark-portfolio) .VPNavBarTitle .logo {
+    filter: none;
+    /* Color the original image silhouette while keeping the linked image and its alt text. */
+    object-position: center 80px;
+    background: linear-gradient(100deg, #c084fa 5%, #6b9dff 30%, #4ad8d1 52%, #f3d9a0 76%, #ff9b73 96%);
+    mask: url('/images/megan-handwriting-header-v2.png') center / contain no-repeat;
+  }
+}
 body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible) .logo{transform:translateY(-2px)}
 .dark-portfolio .content-container{max-width:1060px!important}
 @media(min-width:1280px){.VPDoc.dark-portfolio.has-aside .content-container{max-width:1060px!important}.VPDoc.dark-portfolio.has-aside .container>.content{max-width:1120px;padding-left:16px;padding-right:40px}.VPDoc.dark-portfolio:not(.has-sidebar) .container{max-width:1440px!important}}

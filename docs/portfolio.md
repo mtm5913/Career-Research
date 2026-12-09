@@ -5,7 +5,6 @@ pageClass: dark-portfolio
 ---
 <PageSections />
 <PortfolioExperience />
-<PortfolioFlow />
 
 <PortfolioIntro />
 

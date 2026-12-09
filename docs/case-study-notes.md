@@ -16,11 +16,13 @@ pageClass: dark-portfolio
 
 **My work:** Two semi-structured interviews and thematic annotations. **Status:** Coursework evidence; a proposed design response has not been implemented or tested.
 
+<!-- #region spotify-interview-evidence -->
 <div id="spotify-evidence" class="research-preview" aria-label="Interview evidence trace">
  <div><span>01 / Interview excerpt</span><blockquote>“It was the price.”</blockquote><small>P1 · Free listener</small></div>
  <div><span>02 / My annotation</span><strong>Price concern</strong><small>The label attached to the response</small></div>
  <div><span>03 / Bounded finding</span><strong>Price was this participant’s stated barrier.</strong><small>One participant, not all listeners</small></div>
 </div>
+<!-- #endregion spotify-interview-evidence -->
 
 This bounded trace is why I feature research first. It maps to Deltek’s study-documentation and synthesis responsibilities.
 
@@ -41,12 +43,14 @@ The group combined findings and proposed opportunities. My interview and annotat
 
 ### What these interviews revealed
 
+<!-- #region spotify-comparison -->
 | Topic | Free listener | Premium listener |
 |---|---|---|
 | Price | A barrier to upgrading | Willing to keep paying for valued convenience |
 | Ads | Tolerable | A major reason to prefer Premium |
 | Listening control | Limited skips caused frustration | Valued choosing music without interruption |
 | Familiarity | Familiarity and social influence mattered | A trial and accumulated playlists supported continued use |
+<!-- #endregion spotify-comparison -->
 
 The contrast matters: one interruption or pricing message may not fit both listeners. These are observations from two people, not a claim about the whole Spotify audience.
 
@@ -233,6 +237,7 @@ Our group studied social media usage and intent through diary-study analysis. Th
 
 **I created all eight design opportunities based on the group's findings.** The underlying study and findings were group work. I do not claim sole ownership of data collection, charts, or the full analysis.
 
+<!-- #region diary-design-opportunities -->
 ### From observation to opportunity
 
 | Pattern in the group analysis | My design opportunity | What a future test could ask |
@@ -252,6 +257,7 @@ Our group studied social media usage and intent through diary-study analysis. Th
 6. Explore less disruptive advertisement placements.
 7. Improve content transparency, including AI-content labeling or screening.
 8. Include more informational content to support purposeful use.
+<!-- #endregion diary-design-opportunities -->
 
 ### Decision and limits
 

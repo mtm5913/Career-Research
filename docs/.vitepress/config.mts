@@ -8,7 +8,8 @@ export default defineConfig({
   logo: { src: '/images/megan-handwriting-header-v2.png', alt: 'Megan McNeal' },
   logoLink: `${process.env.SITE_BASE || '/Career-Research/'}portfolio.html`,
   nav: [
-   { text: 'Projects', link: '/portfolio#projects' },
+   { text: 'Overview', link: '/portfolio' },
+   { text: 'Research Projects', link: '/research-projects' },
    { text: 'Case Studies', link: '/case-studies' },
   ],
   outline:[2,2], sidebar:false,

@@ -62,6 +62,7 @@ I compared the tool’s advice with the original articles so I could see whether
 ### What came out of it
 
 The new labels make it easier to see what the answer relies on. I’d next ask photographers to find and explain the evidence behind an answer, then use their feedback to revise the labels if needed.
+
 [Open Fieldlight ↗](https://fieldlight.megan373lab.xyz/)
 
 </details>
@@ -89,6 +90,7 @@ I walked through the editing flow and deliberately changed a definition to see w
 ### What came out of it
 
 Editors can now correct a source and start without choosing a topic. I’d next watch practicing teachers review a draft to see where they need more context or control.
+
 [Open Lecture to Learning ↗](https://lecture.megan373lab.xyz/)
 
 </details>

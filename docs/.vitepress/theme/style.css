@@ -123,6 +123,10 @@ body:has(.dark-portfolio) .VPNavBarMenu {
   gap: 4px;
 }
 
+body:has(.dark-portfolio) :is(.VPNavBarMenuLink, .VPNavScreenMenuLink) {
+  font-family: 'Lora', Georgia, serif;
+}
+
 body:has(.dark-portfolio) .VPNavBarMenuLink {
   padding: 10px 20px 0;
   height: var(--vp-nav-height);

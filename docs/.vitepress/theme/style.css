@@ -395,7 +395,7 @@ body:has(.editorial-portfolio) :is(a, button, summary):focus-visible {
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 500px) {
   .editorial-projects {
     grid-template-columns: 1fr;
   }

@@ -31,6 +31,7 @@ onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStu
       <p class="page-label">UX Research · HCI · May 2028</p>
       <h1 id="portfolio-intro-title">Curious about people.<br>Thoughtful about what comes next.</h1>
       <p>I’m Megan, an HCI student interested in UX research and making everyday experiences easier.</p>
+      <p><a :href="withBase('/overview.html')">Career research</a></p>
       <p class="editorial-intro-facts">Bachelor’s student · Expected May 2028<br>Seeking undergraduate UX research internships<br>Available full time during summer</p>
     </div>
   </section>

@@ -17,6 +17,17 @@ I compared three original employer postings to decide what direction fits my int
 
 </div>
 
+## Individual final {#individual-final}
+
+I built a [portfolio for UX research internship reviewers](./portfolio.html) and [Fieldlight, a photography Q&A app](https://fieldlight.megan373lab.xyz/). I put interview evidence first in the portfolio because Deltek’s internship posting emphasizes documenting and synthesizing studies. Fieldlight lets photographers see which sources support its advice and explains when the available sources can’t answer.
+
+| Project | Try it and see the code | Peer review and what changed |
+|---|---|---|
+| Portfolio | [Career research article](#direction) · [Hosted portfolio](./portfolio.html) · [Code](https://github.com/mtm5913/Career-Research) | [Career Research issue #6](https://github.com/mtm5913/Career-Research/issues/6) flagged that the team project still read as a plan and lacked a demo link. I updated its status, contribution, and working demo link. [Same-task retry](https://github.com/mtm5913/Career-Research/issues/6#issuecomment-7470737179) |
+| Fieldlight | [RAG app article](https://mtm5913.github.io/RAG-Research/overview.html#improve-2026-12-06) · [Try Fieldlight](https://fieldlight.megan373lab.xyz/) · [Code](https://github.com/mtm5913/RAG-Research) | [RAG Research issue #3](https://github.com/mtm5913/RAG-Research/issues/3) flagged that retrieved passages and actual support were easy to confuse. We separated cited support from other search results and rechecked both a supported and an unsupported question. [Same-task retry](https://github.com/mtm5913/RAG-Research/issues/3#issuecomment-7470737343) |
+
+Daniel participated in the peer walkthroughs alongside AI, which operated the browser. The articles record my decisions, AI assistance, and the limits of the checks.
+
 ## My provisional direction {#direction}
 
 **UX research involving AI-enabled products or AI-assisted research workflows.** Understanding behavior, interviewing and synthesis interest me most. Technical learning helps me understand AI limits and work with engineers; the engineering postings are development references, not claims that I qualify now.

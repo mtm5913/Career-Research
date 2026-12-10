@@ -197,10 +197,15 @@ body:has(.dark-portfolio) .VPLocalNav{background:var(--vp-c-bg);border-color:var
 /* A brief blue water ring beneath Megan’s own handwriting. */
 body:has(.dark-portfolio) .VPNavBarTitle .title{position:relative;isolation:isolate}
 body:has(.dark-portfolio) .VPNavBarTitle .title::before,
-body:has(.dark-portfolio) .VPNavBarTitle .title::after{content:'';position:absolute;pointer-events:none;z-index:-1;left:45%;top:50%;width:64px;height:64px;border-radius:50%;background:var(--ripple-blue);mask:radial-gradient(circle,transparent 55%,#000 61%,#000 66%,transparent 73%);opacity:0;transform:translate(-50%,-50%) scale(.3);filter:blur(.6px)}
+body:has(.dark-portfolio) .VPNavBarTitle .title::after{content:'';position:absolute;pointer-events:none;z-index:-1;left:calc(50% - 6px);top:50%;width:64px;height:64px;border-radius:50%;background:var(--ripple-blue);mask:radial-gradient(circle,transparent 55%,#000 61%,#000 66%,transparent 73%);opacity:0;transform:translate(-50%,-50%) scale(.3);filter:blur(.6px)}
 body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:signature-water 1.2s ease-out both}
 body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:signature-water 1.2s .16s ease-out both}
-@keyframes signature-water{0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(-8deg)}25%{opacity:.65}100%{opacity:0;transform:translate(-50%,-50%) scale(1.45) rotate(5deg)}}
+@keyframes signature-water {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.3); }
+  25% { opacity: .65; transform: translate(-50%, -50%) scale(1.75); }
+  72% { opacity: .48; transform: translate(-50%, -50%) scale(3.85); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(4.15); }
+}
 @media(prefers-reduced-motion:reduce){body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:none;opacity:.45;transform:translate(-50%,-50%) scale(1)}body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:none}}
 
 /* Vertical flip, with a long soft edge flowing beneath the page index. */

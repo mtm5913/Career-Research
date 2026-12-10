@@ -92,10 +92,35 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}
 .VPDocOutlineItem .outline-link{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.5}
 
 /* Personal portfolio: expressive entrance, quiet evidence. Research archive stays intact. */
-body:has(.dark-portfolio){--vp-c-bg:#0b0e10;--vp-c-bg-alt:#11171b;--vp-c-bg-soft:#182125;--vp-nav-bg-color:#0b0e10;--vp-c-text-1:#eee7d9;--vp-c-text-2:#b9c3c7;--vp-c-text-3:#a2afb5;--vp-c-brand-1:#a6d7df;--vp-c-brand-2:#c3e9ef;--vp-c-brand-3:#92bdc4;--vp-c-divider:#354146;--vp-c-border:#526168;--navy:#eee7d9;--ivory:#0b0e10;--dusty-blue:#a6d7df;--ripple-blue:#9bdee5;background:#0b0e10}
-body:has(.dark-portfolio) .VPNavBar,body:has(.dark-portfolio) .VPNavBar:has(.title:hover),body:has(.dark-portfolio) .VPNavBar .content-body{background:#0b0e10ed!important;backdrop-filter:blur(15px)}
+body:has(.dark-portfolio) {
+  --vp-c-bg: #dfc8a9;
+  --vp-c-bg-alt: #d6bd9e;
+  --vp-c-bg-soft: #ead8bf;
+  --vp-nav-bg-color: var(--vp-c-bg);
+  --vp-sidebar-bg-color: var(--vp-c-bg);
+  --vp-c-text-1: #171411;
+  --vp-c-text-2: #3b3026;
+  --vp-c-text-3: #504031;
+  --vp-c-brand-1: var(--vp-c-text-1);
+  --vp-c-brand-2: #3b3026;
+  --vp-c-brand-3: #504031;
+  --vp-c-divider: #9c8266;
+  --vp-c-border: #9c8266;
+  --navy: var(--vp-c-text-1);
+  --ivory: var(--vp-c-bg);
+  --dusty-blue: #5a4633;
+  --ripple-blue: #9bdee5;
+  background: var(--vp-c-bg);
+}
+
+body:has(.dark-portfolio) .VPNavBar,
+body:has(.dark-portfolio) .VPNavBar:has(.title:hover),
+body:has(.dark-portfolio) .VPNavBar .content-body {
+  background: var(--vp-c-bg) !important;
+}
+
 body:has(.dark-portfolio) .VPNavBarTitle .logo {
-  filter: brightness(0) invert(.91) sepia(.13);
+  filter: brightness(0);
 }
 
 @media (forced-colors: none) {
@@ -129,10 +154,10 @@ body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible) .logo{
 .dark-portfolio .vp-doc>div{position:relative}
 .dark-portfolio .vp-doc>div:after{content:'';position:absolute;left:-24px;top:650px;bottom:100px;width:15px;border-left:1px solid #76b6bd25;border-radius:50%;pointer-events:none}
 .dark-portfolio .vp-doc p{line-height:1.75}
-.dark-portfolio .vp-doc blockquote{color:#eee7d9;background:#91d4dc08;border-color:#91c5cb}
-.dark-portfolio .vp-doc th{background:#202c31;color:#eee7d9}
-.dark-portfolio .vp-doc tr:nth-child(2n){background:#ffffff03}
-.dark-portfolio .vp-doc .section-eyebrow{color:#b6c5c8;letter-spacing:.18em;margin-top:65px}
+.dark-portfolio .vp-doc blockquote{color:var(--vp-c-text-1);background:var(--vp-c-bg-soft);border-color:var(--vp-c-divider)}
+.dark-portfolio .vp-doc th{background:var(--vp-c-bg-soft);color:var(--vp-c-text-1)}
+.dark-portfolio .vp-doc tr:nth-child(2n){background:#17141108}
+.dark-portfolio .vp-doc .section-eyebrow{color:var(--vp-c-text-2);letter-spacing:.18em;margin-top:65px}
 .dark-portfolio .vp-doc .case-detail{margin-bottom:55px}
 .dark-portfolio .research-preview{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:20px;margin:30px 0 25px;padding:28px 18px;background:radial-gradient(ellipse at 70% 100%,#23434b40,transparent 70%);border:1px solid #53626880}
 .dark-portfolio .research-preview>div{background:#e4dbc7;color:#272d2d;padding:22px 18px;box-shadow:4px 7px 0 #0004;display:flex;flex-direction:column;gap:18px;transform:rotate(-1deg)}
@@ -143,9 +168,9 @@ body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible) .logo{
 .dark-portfolio .research-preview strong{font:400 21px/1.4 Lora,serif}
 .dark-portfolio .research-preview small{font-size:11px;line-height:1.6;margin-top:auto}
 .project-evidence-preview{position:relative;overflow:hidden;border:1px solid #52666c;padding:26px;margin:28px 0;background:radial-gradient(ellipse at 100% 100%,#24545b45,transparent 60%)}
-.project-evidence-preview .preview-label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#aebfc2;margin:0 0 18px}
+.project-evidence-preview .preview-label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--vp-c-text-2);margin:0 0 18px}
 .project-evidence-preview .preview-question{font-family:Lora,serif;font-size:21px;max-width:660px;margin:0 0 20px}
-.evidence-states{display:flex;gap:12px;flex-wrap:wrap}.evidence-states span{border:1px solid #6c8e9270;padding:12px 18px;font-size:13px}.evidence-states span:last-child{border-style:dashed;color:#b9c3c7}
+.evidence-states{display:flex;gap:12px;flex-wrap:wrap}.evidence-states span{border:1px solid #6c8e9270;padding:12px 18px;font-size:13px}.evidence-states span:last-child{border-style:dashed;color:var(--vp-c-text-2)}
 .personal-notes{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center;margin:30px 0 65px}
 .personal-notes aside{border:1px solid #8d9c9c80;padding:30px;transform:rotate(-2deg);background:#c2d4d307;position:relative}
 .personal-notes aside:before{content:'';position:absolute;width:75px;height:75px;border:1px solid #a9d9de88;border-radius:50%;right:-10px;top:-25px}
@@ -155,8 +180,8 @@ body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible) .logo{
 .click-ripples{position:fixed;inset:0;pointer-events:none;z-index:999;overflow:hidden}
 .click-ripples span{position:absolute;width:18px;height:18px;border:1px solid var(--ripple-blue, #9bdee5);border-radius:50%;box-shadow:0 0 0 5px #9bdee520,0 0 15px #9bdee550;transform:translate(-50%,-50%);animation:click-water .8s ease-out forwards}
 @keyframes click-water{to{width:100px;height:100px;opacity:0;box-shadow:0 0 0 12px #9bdee500,0 0 18px #9bdee500}}
-body:has(.dark-portfolio) .back-to-top{background:#18252a;color:#eee7d9;border-color:#607a82}
-body:has(.dark-portfolio) a:focus-visible,body:has(.dark-portfolio) summary:focus-visible,body:has(.dark-portfolio) button:focus-visible{outline:2px solid #9ddde7;outline-offset:5px}
+body:has(.dark-portfolio) .back-to-top{background:var(--vp-c-bg-soft);color:var(--vp-c-text-1);border-color:var(--vp-c-divider)}
+body:has(.dark-portfolio) a:focus-visible,body:has(.dark-portfolio) summary:focus-visible,body:has(.dark-portfolio) button:focus-visible{outline:2px solid var(--vp-c-text-1);outline-offset:5px}
 @media(max-width:767px){.dark-portfolio .portfolio-intro{min-height:660px;padding:22px 0 200px}.dark-portfolio .intro-copy{width:100%;max-width:none}.dark-portfolio .portfolio-intro h1{font-size:43px}.dark-portfolio .intro-art{inset:260px -150px -50px -30px;mask-image:linear-gradient(180deg,transparent,black 42%);opacity:.85}.dark-portfolio .research-preview{grid-template-columns:1fr;gap:16px;padding:20px}.dark-portfolio .research-preview>div{gap:12px}.personal-notes{grid-template-columns:1fr;gap:24px}.personal-notes aside{margin:0 8px}.dark-portfolio .vp-doc>div:after{display:none}.project-evidence-preview{padding:20px}}
 @media(prefers-reduced-motion:reduce){.flow-threads path{animation:none;stroke-dashoffset:0}.geometry,.water-light{animation:none}.click-ripples{display:none}}
 .dark-portfolio .water-art-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;opacity:.92;animation:art-arrive 2s ease-out both}
@@ -164,7 +189,7 @@ body:has(.dark-portfolio) a:focus-visible,body:has(.dark-portfolio) summary:focu
 .dark-portfolio .intro-art .water-light{display:none}
 @keyframes art-arrive{from{opacity:0;transform:scale(1.035)}to{opacity:.92;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.dark-portfolio .water-art-image{animation:none}}
-body:has(.dark-portfolio) .VPLocalNav{background:#11171b;border-color:#354146;color:#b9c3c7}
+body:has(.dark-portfolio) .VPLocalNav{background:var(--vp-c-bg);border-color:var(--vp-c-divider);color:var(--vp-c-text-2)}
 .dark-portfolio .intro-art{mask-image:linear-gradient(90deg,transparent,black 35%),linear-gradient(180deg,transparent,black 9%,black 90%,transparent);mask-composite:intersect}
 .dark-portfolio .water-light{animation:water-breathe 4s ease-in-out 1 alternate}
 @media(max-width:767px){.dark-portfolio .intro-art{mask-image:linear-gradient(180deg,transparent,black 40%,black 90%,transparent)}.dark-portfolio .water-art-image{object-position:100% center}}
@@ -183,7 +208,6 @@ body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after
 .dark-portfolio .intro-art{inset:-35px -360px -45px 8%;transform:scaleY(-1);mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 67%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 16%,#000 78%,transparent 100%);mask-composite:intersect}
 .dark-portfolio .water-art-image{object-position:center}
 .dark-portfolio .VPDocAside{position:relative;z-index:3}
-.dark-portfolio .VPDocAsideOutline{background:linear-gradient(90deg,#0b0e10c9,#0b0e1080);border-radius:2px}
 @media(max-width:1279px) and (min-width:768px){.dark-portfolio .intro-art{right:-60px}}
 @media(max-width:767px){.dark-portfolio .portfolio-intro{overflow:clip}.dark-portfolio .intro-art{inset:260px -150px -50px -30px;mask-image:linear-gradient(180deg,transparent 0%,#000 25%,#000 65%,transparent 100%),linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-composite:intersect}.dark-portfolio .water-art-image{object-position:100% center}}
 
@@ -198,29 +222,12 @@ body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after
 
 /* Fade into the introduction; only the lower threads reach beneath the index. */
 .dark-portfolio .intro-art{inset:-22px -250px -65px 0;mask-image:linear-gradient(90deg,transparent 0%,#000 46%,#000 72%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 17%,#000 75%,transparent 100%);mask-composite:intersect}
-.dark-portfolio .VPDocAsideOutline{background:#0b0e10;border-radius:0}
+.dark-portfolio .VPDocAsideOutline{background:var(--vp-c-bg);border-radius:0}
 .dark-portfolio .intro-art .water-lines{opacity:.28}
 @media(max-width:1279px) and (min-width:768px){.dark-portfolio .intro-art{right:-40px}}
 @media(max-width:767px){.dark-portfolio .intro-art{inset:35px -100px -20px 15%;opacity:.4;mask-image:linear-gradient(90deg,transparent,#000 75%),linear-gradient(180deg,transparent,#000 25%,#000 65%,transparent);mask-composite:intersect}}
 
 /* Editorial portfolio landing; the detailed studies keep their reading width. */
-body:has(.editorial-portfolio) {
-  --vp-c-bg: #0c0c0e;
-  --vp-c-text-1: #f1e3d2;
-  --vp-c-text-2: #c8baac;
-  --vp-c-brand-1: #ead1b3;
-  --vp-c-brand-2: #f9e3cb;
-  --vp-c-divider: #6c5b4c;
-  --navy: var(--vp-c-text-1);
-  background: var(--vp-c-bg);
-}
-
-body:has(.editorial-portfolio) .VPNavBar,
-body:has(.editorial-portfolio) .VPNavBar:has(.title:hover),
-body:has(.editorial-portfolio) .VPNavBar .content-body {
-  background: var(--vp-c-bg) !important;
-}
-
 .editorial-portfolio .VPDoc:not(.has-sidebar) .container,
 .editorial-portfolio .VPDoc:not(.has-sidebar) .content-container,
 .editorial-portfolio .VPDoc:not(.has-sidebar) .container > .content {

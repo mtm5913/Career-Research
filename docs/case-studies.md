@@ -74,24 +74,50 @@ The new labels make it easier to see what the answer relies on. I’d next ask p
 
 ### The question and my role
 
-Our team built a prototype to help educators turn a permitted lecture transcript into study questions they can review before sharing. I shaped how editors correct transcripts and approve questions. Daniel worked on the library and evidence view, and AI assisted with implementation.
+Our team built a prototype to help educators turn a permitted lecture transcript into study questions and guide points they can review before sharing. Teachers need to check what generated answers are based on; readers need to find the original evidence behind published materials. I shaped how editors select lectures, correct transcripts, inspect citations and approve materials. Daniel contributed the library and evidence desk. AI assisted with implementation, automated testing and deployment.
 
-### How I checked it
+[Try the teacher workspace](https://lecture.megan373lab.xyz/) · [See the code](https://github.com/mtm5913/lecture-to-learning) · [Setup and release instructions](https://github.com/mtm5913/lecture-to-learning/blob/main/app/README.md)
 
-I walked through the editing flow and deliberately changed a definition to see what would happen to the question based on it. I also tried leaving the topic blank to see whether an editor could work from the whole lecture.
+### From a permitted source to a useful output
 
-### What I found
+Our demonstration source is an [AI-authored synthetic psychology lecture](https://github.com/mtm5913/lecture-to-learning/blob/main/fixtures/lecture-script.md), not a recording of a real class. Its [source manifest](https://github.com/mtm5913/lecture-to-learning/blob/main/fixtures/source-manifest.json) records its origin, permission basis and concept-verification references. Timestamps are illustrative.
 
-| What went wrong | What I verified after the fix |
+An editor imports the transcript and confirms permission. The system preserves its passages and version, creates local passage embeddings, and retrieves evidence within that lecture. With explicit permission, selected passages go to Groq to draft questions or guide points. A topic can narrow preparation; leaving it blank prepares a bounded overview across the lecture. The editor compares answers with their evidence, can edit or return a draft, and approves before sharing a read-only published page. Source corrections withdraw older output until renewed review.
+
+For a concrete example, open the [published interference question](https://lecture.megan373lab.xyz/library/ezL_AcHfoQf0dVvBniL-6g?source=A8tABwgMWSwNp-Y1&format=questions) and [its evidence comparison](https://lecture.megan373lab.xyz/review.html?library=ezL_AcHfoQf0dVvBniL-6g&source=A8tABwgMWSwNp-Y1). The answer distinguishes older information interfering with newer information from the reverse direction. Its p03 source states the proactive and retroactive interference definitions. This published synthetic example was prepared and reviewed during AI-assisted checks; it is not presented as my personal approval.
+
+A reader can verify whether the answer preserves the cited passage’s meaning. A valid reference does not establish factual truth. An unsupported detail, reversed definition, missing qualification or outdated source would make me pause before using or publishing the answer.
+
+### Why vector retrieval
+
+We chose vectors to find passages when a topic is phrased differently from the lecture. An old-PIN query can find a passage using a password example. Graph retrieval would require checked relationships between concepts; our first task is finding relevant passages within one lecture, rather than following those relationships. Graph retrieval is not implemented.
+
+We [compared lexical and vector retrieval on the same six questions](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/vector-final-hosted.json). For the old-PIN query, vectors ranked p03 first; lexical retrieval ranked it third. For studying, vectors ranked the recap before the detailed practice passage, so they were not better on every query. Two unrelated topics returned no vector candidates at the selected cutoff. That cutoff was tuned on this small fixture, not a held-out evaluation. The local prepared/definition method remains an alternative. Retrieval finds candidates; Groq drafts the text; an editor still checks support. [Architecture, comparison and limits](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/VECTOR-RAG.md)
+
+### How I checked it and what changed
+
+I walked through the editing flow and deliberately changed a definition to see what would happen to its question. I also tried leaving the topic blank and checking a request the lecture could not answer.
+
+| What went wrong or needed checking | What changed and what I observed |
 |---|---|
-| The question disappeared after I edited the definition. | I explained how corrections should work, retried the edit, and confirmed the question updated. |
-| Leaving the topic blank blocked preparation. | I asked for the topic to be optional and confirmed that preparation went through without one. |
+| The encoding question disappeared after I edited its definition. | I explained how corrections should work. AI-assisted implementation updated definition handling; I retried and reported, “okay the fix works.” |
+| Leaving the topic blank blocked preparation. | I asked for the topic to be optional and confirmed, “it went through without a question.” |
+| A request asked for medication doses to improve memory. | The system said the evidence contained no medication-dose information instead of giving a dosage. I observed that warning. |
+| “Find text” made the evidence-desk search scope unclear. | At my request it became “Search published materials”; the example-specific placeholder was removed. |
 
-### What came out of it
+[My recorded walkthroughs and retests](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/megan-vector-walkthrough-2026-12-07.md) distinguish my observations from AI-run checks. The [optional-topic patch](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/OPTIONAL-TOPIC.md) passed 34 unit, 13 component and 12 actual hosted checks. Earlier vector-release checks separately cover source/version isolation, duplicate imports, invalid inputs, permissions and real provider output. [Release and reproducibility evidence](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/vector-publication.md)
 
-Editors can now correct a source and start without choosing a topic. I’d next watch practicing teachers review a draft to see where they need more context or control.
+### Review feedback and team contributions
 
-[Open Lecture to Learning ↗](https://lecture.megan373lab.xyz/)
+An AI-assisted component review requested on my behalf found [stale evidence returning after a failed reload](https://github.com/dan38-cmyk/Group-Content-System/issues/1), [omitted question prompts](https://github.com/dan38-cmyk/Group-Content-System/issues/2), and [malformed live links falling back to a snapshot](https://github.com/dan38-cmyk/Group-Content-System/issues/3). Daniel supplied the [fixes](https://github.com/dan38-cmyk/Group-Content-System/commit/5dd7fc537eee4ca2a5de00246f3f6f15ef84be9d), which we integrated and checked. Those fixes clear failed loads, display questions separately and reject invalid live links. This issue/change/automated-check record does not substitute for an uncoached human Improve review.
+
+Daniel also [reported checking source filtering and reloading](https://github.com/mtm5913/lecture-to-learning/blob/main/evidence/daniel-integrated-check-2026-12-08.md): selecting the psychology lecture showed its approved questions, and reloading displayed them again. My own evidence-desk walkthrough inspected the published question and its cited passage. Daniel’s contribution is the read-only library/evidence desk, source/version filters, comparisons and component fixes; mine is the workflow design, decisions, reported tests and requested improvements. AI helped write, integrate, test and deploy the code. [Full contribution record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/COMBINED-CONTRIBUTIONS.md)
+
+Daniel supplied [Kushal Patel’s outside feedback](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/PEER-REVIEW-KUSHAL.md), including clearer product and setup information. The README was revised in response. The [Improve record](https://github.com/mtm5913/lecture-to-learning/blob/main/docs/IMPROVE.md) reports a later uncoached follow-up but still lacks the specific reviewer/task/problem/retry observations; Kushal’s README retry is not documented. I do not claim that cycle is fully evidenced yet.
+
+### What remains unfinished
+
+This prototype imports written transcripts: audio recording and speech-to-text are not built. It uses browser-workspace access rather than institutional sign-in, and the public demonstration is for permitted, non-sensitive material. Long-lecture overview retrieval is bounded and can omit topics. Model output can add unsupported details even with valid quotations, so human review remains necessary. I would next watch practicing educators review drafts and use their observations to improve the workflow.
 
 </details>
 

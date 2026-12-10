@@ -4,10 +4,10 @@ import { withBase } from 'vitepress'
 
 const studiesPath = '/case-studies.html'
 const projects = [
-  { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis', cover: 'spotify-illustration.png', project: withBase(studiesPath + '#spotify-evidence') },
+  { id: 'spotify', name: 'Spotify', category: 'Interviews & synthesis', cover: 'spotify-illustration.png' },
   { id: 'fieldlight', name: 'Fieldlight', category: 'RAG app', cover: 'fieldlight-logo.png', project: 'https://fieldlight.megan373lab.xyz/' },
   { id: 'lecture-to-learning', name: 'Lecture to Learning', category: 'Educational content system', cover: 'lecture-to-learning-logo.png', project: 'https://lecture.megan373lab.xyz/' },
-  { id: 'diary', name: 'Diary study', category: 'Research to design opportunities', cover: 'diary-illustration-close.png', project: withBase(studiesPath + '#diary-opportunities') },
+  { id: 'diary', name: 'Diary study', category: 'Research to design opportunities', cover: 'diary-illustration-close.png' },
   { id: 'olive', name: 'Olive', category: 'AI-assisted app development', cover: 'olive-icon.png', project: 'https://olive.megan373lab.xyz/' },
 ]
 
@@ -42,7 +42,7 @@ onUnmounted(() => window.removeEventListener('hashchange', redirectLegacyCaseStu
         <span class="editorial-project-category">{{ project.category }}</span>
         <h2 class="editorial-project-name">{{ project.name }}</h2>
         <div class="editorial-project-links">
-          <a :href="project.project" :target="project.project.startsWith('https://') ? '_blank' : undefined" rel="noopener" :aria-label="'View project: ' + project.name">View project</a>
+          <a v-if="project.project" :href="project.project" :target="project.project.startsWith('https://') ? '_blank' : undefined" rel="noopener" :aria-label="'View project: ' + project.name">View project</a>
           <a :href="withBase(studiesPath + '#' + project.id)" :aria-label="'Read case study: ' + project.name">Read case study</a>
         </div>
       </div>

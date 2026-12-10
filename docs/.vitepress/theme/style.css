@@ -119,6 +119,32 @@ body:has(.dark-portfolio) .VPNavBar .content-body {
   background: var(--vp-c-bg) !important;
 }
 
+body:has(.dark-portfolio) .VPNavBarMenu {
+  gap: 4px;
+}
+
+body:has(.dark-portfolio) .VPNavBarMenuLink {
+  padding: 10px 20px 0;
+  height: var(--vp-nav-height);
+  line-height: 1.3;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+}
+
+body:has(.dark-portfolio) .VPNavBarMenuLink:is(.active, :hover, :focus-visible) {
+  background: linear-gradient(to bottom, transparent 24%, #c8a882 24%);
+}
+
+body:has(.dark-portfolio) .VPNavBarMenuLink.active span {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+body:has(.dark-portfolio) .VPNavScreenMenuLink {
+  font-size: 17px;
+  font-weight: 600;
+}
+
 body:has(.dark-portfolio) .VPNavBarTitle .logo {
   filter: brightness(0);
 }

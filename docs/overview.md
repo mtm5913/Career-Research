@@ -1,8 +1,10 @@
 ---
 title: Career Research
 outline: [2, 2]
+pageClass: dark-portfolio
 ---
 <PageSections />
+<PortfolioExperience />
 
 <div class="simple-intro">
 <p class="page-label">MEGAN MCNEAL · CAREER RESEARCH</p>

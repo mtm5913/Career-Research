@@ -194,20 +194,6 @@ body:has(.dark-portfolio) .VPLocalNav{background:var(--vp-c-bg);border-color:var
 .dark-portfolio .water-light{animation:water-breathe 4s ease-in-out 1 alternate}
 @media(max-width:767px){.dark-portfolio .intro-art{mask-image:linear-gradient(180deg,transparent,black 40%,black 90%,transparent)}.dark-portfolio .water-art-image{object-position:100% center}}
 
-/* A brief blue water ring beneath Megan’s own handwriting. */
-body:has(.dark-portfolio) .VPNavBarTitle .title{position:relative;isolation:isolate}
-body:has(.dark-portfolio) .VPNavBarTitle .title::before,
-body:has(.dark-portfolio) .VPNavBarTitle .title::after{content:'';position:absolute;pointer-events:none;z-index:-1;left:calc(50% - 6px);top:50%;width:64px;height:64px;border-radius:50%;background:var(--ripple-blue);mask:radial-gradient(circle,transparent 55%,#000 61%,#000 66%,transparent 73%);opacity:0;transform:translate(-50%,-50%) scale(.3);filter:blur(.6px)}
-body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:signature-water 1.2s ease-out both}
-body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:signature-water 1.2s .16s ease-out both}
-@keyframes signature-water {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(.3); }
-  25% { opacity: .65; transform: translate(-50%, -50%) scale(1.75); }
-  72% { opacity: .48; transform: translate(-50%, -50%) scale(3.85); }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(4.15); }
-}
-@media(prefers-reduced-motion:reduce){body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::before{animation:none;opacity:.45;transform:translate(-50%,-50%) scale(1)}body:has(.dark-portfolio) .VPNavBarTitle .title:is(:hover,:focus-visible)::after{animation:none}}
-
 /* Vertical flip, with a long soft edge flowing beneath the page index. */
 .dark-portfolio .portfolio-intro{overflow:visible}
 .dark-portfolio .intro-art{inset:-35px -360px -45px 8%;transform:scaleY(-1);mask-image:linear-gradient(90deg,transparent 0%,#000 38%,#000 67%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 16%,#000 78%,transparent 100%);mask-composite:intersect}
